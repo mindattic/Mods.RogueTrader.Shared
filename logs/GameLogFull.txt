@@ -1,0 +1,1143 @@
+[04.11.2026 19:57:26:998 - System][Message]: LoggingConfiguration.Configure()
+[04.11.2026 19:57:26:999 - System][Message]: Graphics API: Direct3D11
+[04.11.2026 19:57:26:999 - System][Message]: GameStarter initProcess
+[04.11.2026 19:57:26:999 - System][Message]: SystemUtil.WaitForPreviousProcessToFinish();
+[04.11.2026 19:57:27:154 - Audio][Message]: WwiseUnity: Audio service started.
+[04.11.2026 19:57:27:766 - SplashScreenController][Message]: Prepared events : UI_Splash_OwlcatLogo_Play,DoNothing,UI_Splash_GWLogo_Play,UI_Splash_Engines_Play,UI_Splash_EnginesFirstLaunch_Play,UI_Splash_Warning_Play,UI_Splash_WarningFirstLaunch_Play,UI_Splash_RTLogo_Play
+[04.11.2026 19:57:27:771 - Audio][Message]: WwiseUnity: Audio service driver: [AkSoundService] (Kingmaker.Sound.AkAudioService/AudioServiceDrivingBehaviour)
+[04.11.2026 19:57:27:771 - System][Message]: AkAudioService.EnsureAudioInitialized();
+[04.11.2026 19:57:27:782 - StoreManager][Message]: Detected store type: Steam
+[04.11.2026 19:57:27:952 - Net][Message]: [SlidingWindowDesyncDetectionStrategy]  will be used for potential desync handle.
+[04.11.2026 19:57:28:100 - Net][Message]: [SlidingWindowDesyncDetectionStrategy] UIDesyncHandler, SendToRemoteDesyncHandler will be used for serious desync handle.
+[04.11.2026 19:57:28:100 - Net][Message]: [SyncNetManager] SlidingWindowDesyncDetectionStrategy will be used for desync detection.
+[04.11.2026 19:57:28:105 - Net][Message]: [NetGame][FSM] State changed: PlatformNotInitialized -> PlatformNotInitialized
+[04.11.2026 19:57:28:128 - Settings][Message]: Applying selected graphics quality preset: High
+[04.11.2026 19:57:28:136 - Settings][Message]: Displays Info:
+[04.11.2026 19:57:28:136 - Settings][Message]:  - (0) system: 1920x1200, rendering: 1920x1200
+[04.11.2026 19:57:28:136 - Settings][Message]: Generating resolution list from Screen.resolutions (system: 1920x1200, display id: 0)
+[04.11.2026 19:57:28:136 - Settings][Message]: - 640x480 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 640x480 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 800x600 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 800x600 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1024x768 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1024x768 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1152x864 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1152x864 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x600 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x600 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x720 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x720 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x768 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x768 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x800 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x800 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x960 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x960 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x1024 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1280x1024 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1360x768 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1360x768 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1366x768 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1366x768 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1400x1050 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1400x1050 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1440x900 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1440x900 : 144
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1600x900 : 60
+[04.11.2026 19:57:28:136 - Settings][Message]: - 1600x900 : 144
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1600x1200 : 60
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1600x1200 : 144
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1680x1050 : 60
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1680x1050 : 144
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1920x1080 : 60
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1920x1080 : 144
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1920x1200 : 60
+[04.11.2026 19:57:28:137 - Settings][Message]: - 1920x1200 : 144
+[04.11.2026 19:57:28:138 - Settings][Message]: Relevant Resolutions: 1920x1200,1920x1080,1680x1050,1600x900,1280x1024,1440x900,1366x768,1360x768,1280x800,1280x720,1024x768
+[04.11.2026 19:57:28:138 - Settings][Message]: Current Screen Resolution: 1920x1200
+[04.11.2026 19:57:28:138 - Settings][Message]: Current Resolution ID: 0
+[04.11.2026 19:57:28:138 - Settings][Message]: Current Fullscreen Mode: FullScreenWindow, Saved Fullscreen Mode: FullScreenWindow
+[04.11.2026 19:57:28:139 - Settings][Message]: AutoDetectResolution - Start
+[04.11.2026 19:57:28:139 - Settings][Message]: Main Display SystemResolution: 1920x1200
+[04.11.2026 19:57:28:139 - Settings][Message]: Screen Current Resolution: 1920x1200
+[04.11.2026 19:57:28:139 - Settings][Message]: Saved Resolution: 1920x1200
+[04.11.2026 19:57:28:139 - Settings][Message]: Current display: Kingmaker.Settings.Entities.SettingsEntityInt
+[04.11.2026 19:57:28:139 - Settings][Message]: Current display ID: 0
+[04.11.2026 19:57:28:139 - Settings][Message]: Displays count: 1
+[04.11.2026 19:57:28:150 - Settings][Message]: Auto detected resolution ID: 0
+[04.11.2026 19:57:28:150 - Settings][Message]: Saved Resolution: 1920x1200
+[04.11.2026 19:57:28:161 - Settings][Message]: Graphics settings:
+    VSyncMode: EveryFrame
+    FrameRateLimitEnabled: False
+    FrameRateLimit: 60
+    ShadowsQuality: High
+    TexturesQuality: High
+    DepthOfField: True
+    Bloom: True
+    ReflectionProbes: True
+    ShadowsUpdateFrequency: Medium
+    SSAOQuality: High
+    SSRQuality: Medium
+    AntialiasingMode: TAA
+    AntialiasingQuality: High
+    FootprintsMode: All
+    UpscalerMode: Fsr
+    FsrMode: Off
+    FsrSharpness: 0.92
+    VolumetricLightingQuality: High
+    ParticleSystemsLightingEnabled: True
+    ParticleSystemsShadowsEnabled: False
+    FilmGrainEnabled: True
+    UIFrequentTimerInterval: 0.05
+    UIInfrequentTimerInterval: 0.25
+    CrowdQuality: Dense
+
+[04.11.2026 19:57:28:161 - System][Message]: SettingsRoot.Initialize(m_SettingValues);
+[04.11.2026 19:57:28:169 - System][Message]: SettingsController.Instance.InitializeSoundController();
+[04.11.2026 19:57:28:170 - LocalizationManager][Message]: Initialize in progress.
+[04.11.2026 19:57:28:180 - LocalizationManager][Message]: Loading localization packs...
+[04.11.2026 19:57:28:181 - LocalizationManager][Message]: Loading Sound Pack Async...
+[04.11.2026 19:57:28:182 - LocalizationManager][Message]: Loading enGB Pack Async...
+[04.11.2026 19:57:28:182 - System][Message]: LocalizationManager.Instance.Init
+[04.11.2026 19:57:28:185 - System][Message]: TextTemplateEngineProxy.Instance.Initialize
+[04.11.2026 19:57:28:188 - Default][Message]: ✅ StbDxt_GPU_MiniMax shader loaded
+[04.11.2026 19:57:28:191 - LocalizationManager][Message]: Loading Sound Pack Started.
+[04.11.2026 19:57:28:191 - LocalizationManager][Message]: Loading enGB Pack Started.
+[04.11.2026 19:57:28:209 - ReportingUtils][Message]: 
+[04.11.2026 19:57:28:210 - ReportingUtils][Message]: Instantiate ReportingUtils
+[04.11.2026 19:57:28:213 - ReportSender][Message]: Set mode to All
+[04.11.2026 19:57:28:218 - System][Message]: Game.EnsureGameLifetimeServices();
+[04.11.2026 19:57:28:218 - System][Message]: GameStarter.Awake finished
+[04.11.2026 19:57:28:218 - Default][Message]: Startup options: Release
+[04.11.2026 19:57:28:218 - System][Message]: InitComplete = true;
+[04.11.2026 19:57:28:219 - System][Message]: SoundState.Instance.MusicStateHandler.SetDefaultState();
+[04.11.2026 19:57:28:219 - LocalizationManager][Message]: Loaded localization pack Sound
+[04.11.2026 19:57:28:220 - Mods][Message]: Starting Steam Workshop Integration.
+[04.11.2026 19:57:28:230 - Mods][Message]: Starting OwlcatUnityModManager
+[04.11.2026 19:57:28:258 - UnityModManager][Message]: Owlcat UnityModManager.dll is already set up.
+[04.11.2026 19:57:28:422 - LocalizationManager][Message]: Loaded localization pack enGB
+[04.11.2026 19:57:28:565 - UnityModManager][Message]: Initialize.
+[04.11.2026 19:57:28:565 - UnityModManager][Message]: Version: 0.25.0.
+[04.11.2026 19:57:28:565 - UnityModManager][Message]: OS: Microsoft Windows NT 10.0.26300.0 AMD64.
+[04.11.2026 19:57:28:565 - UnityModManager][Message]: Net Framework: 4.0.30319.42000.
+[04.11.2026 19:57:28:565 - UnityModManager][Message]: Unity Engine: 6000.0.641.
+[04.11.2026 19:57:28:676 - UnityModManager][Message]: Mods path: C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\UnityModManager.
+[04.11.2026 19:57:28:676 - System][Message]: Mods path: C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\UnityModManager.
+[04.11.2026 19:57:28:676 - UnityModManager][Message]: Parsing mods.
+[04.11.2026 19:57:28:676 - UnityModManager][Message]: Reading file 'C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\UnityModManager\MicroPatches\Info.json'.
+[04.11.2026 19:57:28:685 - UnityModManager][Message]: Reading file 'C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\UnityModManager\RogueTraderBrevity\Info.json'.
+[04.11.2026 19:57:28:689 - UnityModManager][Message]: Sorting mods.
+[04.11.2026 19:57:28:690 - UnityModManager][Message]: Loading mods.
+[04.11.2026 19:57:28:691 - UnityModManager][Message]: [MicroPatches]  Version '1.21.1'. Loading.
+[04.11.2026 19:57:28:890 - UnityModManager][Message]: [MicroPatches]  Running patch class BetterModLogger
+[04.11.2026 19:57:28:968 - UnityModManager][Message]: [MicroPatches]  Running patch class PatchModLogInvocations
+[04.11.2026 19:57:29:021 - UnityModManager][Message]: [MicroPatches]  Running patch class BlueprintPatchWithMod
+[04.11.2026 19:57:29:027 - UnityModManager][Message]: [MicroPatches]  Running patch class BlueprintPatchComponentOwnerFix
+[04.11.2026 19:57:29:031 - UnityModManager][Message]: [MicroPatches]  Running patch class BlueprintPatchExtension
+[04.11.2026 19:57:29:038 - UnityModManager][Message]: [MicroPatches]  Running patch class ElementAssetGuidNullFix
+[04.11.2026 19:57:29:040 - UnityModManager][Message]: [MicroPatches]  Running patch class EnhancedOMMDependencies
+[04.11.2026 19:57:29:042 - UnityModManager][Message]: [MicroPatches]  Running patch class OwlModDirectReferenceBundleDependenciesFix
+[04.11.2026 19:57:29:053 - UnityModManager][Message]: [MicroPatches]  Running patch class OwlmodFixes1_2_1
+[04.11.2026 19:57:29:065 - UnityModManager][Message]: [MicroPatches]  Running patch class OwlModIgnoreMissingLocalization
+[04.11.2026 19:57:29:068 - UnityModManager][Message]: [MicroPatches]  Running patch class SharedStrings
+[04.11.2026 19:57:29:070 - UnityModManager][Message]: [MicroPatches]  Running patch class ShorterMissingDlcMessage
+[04.11.2026 19:57:29:073 - UnityModManager][Message]: [MicroPatches]  Running patch class SilenceKeyBindingConflict
+[04.11.2026 19:57:29:077 - UnityModManager][Message]: [MicroPatches]  Running patch class SilenceNoBindingLog
+[04.11.2026 19:57:29:082 - UnityModManager][Message]: [MicroPatches]  Running patch class TurnBasedEventsTriggerRemoteCompanionFix
+[04.11.2026 19:57:29:088 - UnityModManager][Message]: [MicroPatches]  Running patch class FixTMP
+[04.11.2026 19:57:29:093 - UnityModManager][Message]: [MicroPatches]  Running patch class PatchOperations
+[04.11.2026 19:57:29:122 - UnityModManager][Message]: [MicroPatches]  Running patch class LogModAndVersionOnLoad
+[04.11.2026 19:57:29:122 - UnityModManager][Message]: [MicroPatches]  Running experimental patches
+[04.11.2026 19:57:29:122 - UnityModManager][Message]: [MicroPatches]  Active.
+[04.11.2026 19:57:29:124 - UnityModManager][Message]: [MicroPatches]  Loading time 0.43 s.
+[04.11.2026 19:57:29:124 - UnityModManager][Message]: [RogueTraderBrevity]  Version '3.0.0'. Loading.
+[04.11.2026 19:57:29:194 - UnityModManager][Message]: [RogueTraderBrevity]  39649 shortened lines ready
+[04.11.2026 19:57:29:194 - UnityModManager][Message]: [RogueTraderBrevity]  Active.
+[04.11.2026 19:57:29:194 - UnityModManager][Message]: [RogueTraderBrevity]  Loading time 0.07 s.
+[04.11.2026 19:57:29:195 - UnityModManager][Message]: FINISH. SUCCESSFUL LOADED 2/2 MODS.
+[04.11.2026 19:57:29:196 - UnityModManager][Message]: Spawning OwlcatUnityModManager.
+[04.11.2026 19:57:30:538 - UnityModManager][Message]: Checking updates.
+[04.11.2026 19:57:30:598 - Mods][Message]:  UnityModManagerAdapter.Instance.TryStart
+[04.11.2026 19:57:30:598 - Mods][Message]: Starting Owlcat Mod Manager
+[04.11.2026 19:57:30:602 - Mods][Message]: Disabled Modifications 
+[04.11.2026 19:57:30:602 - Mods][Message]: Active modifications 
+[04.11.2026 19:57:30:604 - Mods][Message]: Load modifications' descriptors: C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\Modifications
+[04.11.2026 19:57:30:610 - UnityModManager][Message]: [MicroPatches]  [MicroPatch BetterModLogger] RogueTrader.Overwatch.Logger.Name = RogueTrader.Overwatch
+[04.11.2026 19:57:30:610 - UnityModManager][Message]: [MicroPatches]  [MicroPatch BetterModLogger] Log file path: C:\Users\JRusnack\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\Modifications\RogueTrader.Overwatch_Log.txt
+[04.11.2026 19:57:30:610 - RogueTrader.Overwatch][Message]: Successfully loaded Overwatch 4.0.0
+[04.11.2026 19:57:30:612 - Mods][Message]: Apply modification: RogueTrader.Overwatch (C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\Modifications\RogueTrader.Overwatch)
+[04.11.2026 19:57:30:618 - RogueTrader.Overwatch][Message]: Load assembly: C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\Modifications\RogueTrader.Overwatch\Assemblies\RogueTrader.Overwatch.dll
+[04.11.2026 19:57:30:675 - RogueTrader.Overwatch][Message]: Load assembly: C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader\Modifications\RogueTrader.Overwatch\Assemblies\__folder_managed_by_vortex
+[04.11.2026 19:57:30:675 - RogueTrader.Overwatch][Message]: Mod Assemblies folder contains non dll file. Please avoid it. C:/Users/JRusnack/AppData/LocalLow/Owlcat Games/Warhammer 40000 Rogue Trader/Modifications/RogueTrader.Overwatch/Assemblies/__folder_managed_by_vortex
+[04.11.2026 19:57:30:675 - RogueTrader.Overwatch][Message]: Initialize assembly: RogueTrader.Overwatch, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+[04.11.2026 19:57:30:800 - Mods][Message]: RogueTrader.Overwatch: patched OwlcatModification.ApplyContent
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched PartOverwatch.TryTriggerAttack
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RuleCalculateAbilityRange.OnTrigger
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RuleCalculateAbilityActionPointCost.OnTrigger
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched WarhammerAbilityAttackDelivery.Deliver
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched AbilityCasterHasWeaponWithRangeType.IsCasterRestrictionPassed
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched AbilityCasterMainWeaponHasAmmo.IsCasterRestrictionPassed
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched AbilityEffectOverwatch.Apply
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched PartUnitUISettings.TryToInitialize
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RuleDealDamage.OnTrigger
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched AiBrainHelper.GatherThreatsData
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched DecisionContext.IsUsableAbility
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched TaskNodeSelectAbilityTarget.TickInternal
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched AbilityDataHelper.GatherAffectedTargetsData
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RuleCalculateHitChances.OnTrigger
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched AbilityAoEPatternSettings.GetOrientedPattern
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched UnitUseAbility.OnStart
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched PartOverwatch.Stop
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched OverwatchController.Tick
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RulePerformAttackRoll.OnTrigger
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RuleCalculateHitChances.OnTriggerRanged
+[04.11.2026 19:57:30:802 - Mods][Message]: RogueTrader.Overwatch: patched RuleCalculateDamage.OnTrigger
+[04.11.2026 19:57:30:803 - Mods][Message]: Saving OwlcatModManager Settings changes.
+[04.11.2026 19:57:30:808 - Mods][Message]: Owlcat Mod Manager finished initialization
+[04.11.2026 19:57:30:812 - Mods][Message]: Mods info: used mods count -3, external umm - False, playing with mods - True
+[04.11.2026 19:57:30:814 - System][Message]: GameStarter Init end
+[04.11.2026 19:57:30:853 - UI][Message]: SplashScreenController: Activating Owlcat
+[04.11.2026 19:57:30:855 - UI][Message]: SplashScreenController: Activating GamesWorshop
+[04.11.2026 19:57:30:855 - UI][Message]: SplashScreenController: Activating Middleware
+[04.11.2026 19:57:30:855 - UI][Message]: SplashScreenController: Activating PhotosensitivityWarning
+[04.11.2026 19:57:30:857 - Localization][Error]: missing string: 5a27d3c9-dc2f-4c8e-80f6-a8144b50e696
+[04.11.2026 19:57:30:857 - Localization][Error]: missing string: d1c3acee-91bf-49cb-b7c9-cb9f9657f81c
+[04.11.2026 19:57:30:857 - UI][Message]: SplashScreenController: Activating RogueTraderLogo
+[04.11.2026 19:57:30:857 - UnityModManager][Message]: Checking updates.
+[04.11.2026 19:57:31:012 - UnityModManager][Message]: [RogueTraderBrevity]  short dialogue on 39649 lines
+[04.11.2026 19:57:31:019 - LocalizationManager][Message]: Loading enGB Pack Started.
+[04.11.2026 19:57:31:019 - LocalizationManager][Message]: Loaded localization pack enGB
+[04.11.2026 19:57:31:634 - System][Message]: SplashScreenController: Playing Owlcat
+[04.11.2026 19:57:31:636 - System][Message]: Play splash screen audio event=UI_Splash_OwlcatLogo_Play, soundId=3
+[04.11.2026 19:57:34:407 - System][Message]: SplashScreenController: Stopping Owlcat
+[04.11.2026 19:57:34:407 - System][Message]: SplashScreenController: Stopping GamesWorshop
+[04.11.2026 19:57:34:407 - System][Message]: SplashScreenController: Stopping RogueTraderLogo
+[04.11.2026 19:57:34:426 - System][Message]: Start Show Logo Animation
+[04.11.2026 19:57:34:435 - System][Message]: GameStarter.StartGame started
+[04.11.2026 19:57:34:440 - System][Message]: GameStarter.StartGame: Loading common bundles
+[04.11.2026 19:57:34:708 - Bundles][Error]: Bundle not found: encyclopedia
+[04.11.2026 19:57:34:716 - Unity][Error]: Failed to read data for the AssetBundle ''.
+[04.11.2026 19:57:38:000 - System][Message]: GameStarter.StartGame: Init Library
+[04.11.2026 19:57:40:913 - Unity][Warning]: Serialization depth limit 10 exceeded at 'ClipSettings.ClipWrapper'. There may be an object composition cycle in one or more of your serialized classes. Consider rearranging data or use `[SerializeReference]`. 
+
+Serialization hierarchy:
+11: ClipSettings.ClipWrapper
+10: AttackVariantSettings.Ready
+9: AlternativeAttackVariantSettings.Settings
+8: AttackVariantSettings.AlternativeAnimations
+7: AlternativeAttackVariantSettings.Settings
+6: AttackVariantSettings.AlternativeAnimations
+5: AlternativeAttackVariantSettings.Settings
+4: AttackVariantSettings.AlternativeAnimations
+3: AlternativeAttackVariantSettings.Settings
+2: AttackVariantSettings.AlternativeAnimations
+1: WeaponStyleSettings.Single
+0: Kingmaker.Visual.Animation.Kingmaker.Actions::WarhammerUnitAnimationActionHandAttack.m_Settings
+
+[04.11.2026 19:57:40:916 - Unity][Warning]: Serialization depth limit 10 exceeded at 'AttackVariantSettings.Ready'. There may be an object composition cycle in one or more of your serialized classes. Consider rearranging data or use `[SerializeReference]`. 
+
+Serialization hierarchy:
+11: AttackVariantSettings.Ready
+10: AlternativeAttackVariantSettings.Settings
+9: AttackVariantSettings.AlternativeAnimations
+8: AlternativeAttackVariantSettings.Settings
+7: AttackVariantSettings.AlternativeAnimations
+6: AlternativeAttackVariantSettings.Settings
+5: AttackVariantSettings.AlternativeAnimations
+4: AlternativeAttackVariantSettings.Settings
+3: AttackVariantSettings.AlternativeAnimations
+2: AlternativeAttackVariantSettings.Settings
+1: AttackVariantSettings.AlternativeAnimations
+0: WeaponStyleSettings.Single
+
+[04.11.2026 19:57:40:920 - Unity][Warning]: Serialization depth limit 10 exceeded at 'AttackVariantSettings.Ready'. There may be an object composition cycle in one or more of your serialized classes. Consider rearranging data or use `[SerializeReference]`. 
+
+Serialization hierarchy:
+11: AttackVariantSettings.Ready
+10: AlternativeAttackVariantSettings.Settings
+9: AttackVariantSettings.AlternativeAnimations
+8: AlternativeAttackVariantSettings.Settings
+7: AttackVariantSettings.AlternativeAnimations
+6: AlternativeAttackVariantSettings.Settings
+5: AttackVariantSettings.AlternativeAnimations
+4: AlternativeAttackVariantSettings.Settings
+3: AttackVariantSettings.AlternativeAnimations
+2: AlternativeAttackVariantSettings.Settings
+1: AttackVariantSettings.AlternativeAnimations
+0: AlternativeAttackVariantSettings.Settings
+
+[04.11.2026 19:57:41:411 - Unity][Warning]: The referenced script on this Behaviour (Game Object '') is missing!
+[04.11.2026 19:57:42:476 - Console][Message]: Executing command: exec with args autoexec.cfg, True
+[04.11.2026 19:57:42:484 - Console][Message]: Command ok
+[04.11.2026 19:57:42:489 - RogueTrader.Overwatch][Exception]: Exception occured while applying modification RogueTrader.Overwatch : Overwatch
+System.IO.DirectoryNotFoundException: Could not find a part of the path 'C:\Users\JRusnack\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\Modifications\RogueTrader.Overwatch\Bundles'.
+   at System.IO.Enumeration.FileSystemEnumerator`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].CreateDirectoryHandle(System.String,System.Boolean) (in :0)
+   at System.IO.Enumeration.FileSystemEnumerator`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]..ctor(System.String,System.IO.EnumerationOptions) (in :0)
+   at System.IO.Enumeration.FileSystemEnumerable`1+DelegateEnumerator[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]..ctor(System.IO.Enumeration.FileSystemEnumerable`1[System.String]) (in :0)
+   at System.IO.Enumeration.FileSystemEnumerable`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]..ctor(System.String,System.IO.Enumeration.FileSystemEnumerable`1+FindTransform[System.String],System.IO.EnumerationOptions) (in :0)
+   at System.IO.Enumeration.FileSystemEnumerableFactory.UserFiles(System.String,System.String,System.IO.EnumerationOptions) (in :0)
+   at System.IO.Directory.InternalEnumeratePaths(System.String,System.String,System.IO.SearchTarget,System.IO.EnumerationOptions) (in :0)
+   at System.IO.Directory.GetFiles(System.String,System.String,System.IO.EnumerationOptions) (in :0)
+   at System.IO.Directory.GetFiles(System.String,System.String,System.IO.SearchOption) (in :0)
+ --- End of Exception Stack Trace ---
+   at Kingmaker.Modding.OwlcatModification.Kingmaker.Modding.OwlcatModification.ApplyContent_Patch3(Kingmaker.Modding.OwlcatModification) (in :0)
+   at Kingmaker.Modding.OwlcatModificationsManager.ApplyModificationsContent() (in :0)
+   at Code.GameCore.Modding.ModInitializer.ApplyOwlcatModificationsContent() (in :0)
+   at Kingmaker.GameStarter+<StartGameCoroutine>d__27.MoveNext() (in :0)
+   at UnityEngine.SetupCoroutine.InvokeMoveNext(System.Collections.IEnumerator,System.IntPtr) (in :0)
+
+[04.11.2026 19:57:42:590 - System][Message]: GameStarter.StartGame: Loading Library Finished
+[04.11.2026 19:57:42:608 - StoreManager][Message]: Initializing store: Steam
+[04.11.2026 19:57:42:608 - StoreManager][Message]: Refreshing dlc list
+[04.11.2026 19:57:42:612 - System][Message]: DLC DLC1VoidShadows is available through Steam (ID 2951990).
+[04.11.2026 19:57:42:612 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for DLC1VoidShadows: purchased = True, download = Loaded, mounted = True
+[04.11.2026 19:57:42:613 - System][Message]: DLC DLC2LexImperialis is available through Steam (ID 3622820).
+[04.11.2026 19:57:42:613 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for DLC2LexImperialis: purchased = True, download = Loaded, mounted = True
+[04.11.2026 19:57:42:613 - System][Message]: DLC SeasonPass is available through Steam (ID 2687230).
+[04.11.2026 19:57:42:613 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for SeasonPass: purchased = True, download = Loaded, mounted = True
+[04.11.2026 19:57:42:613 - System][Message]: DLC SeasonPass2 is not available through Steam (ID 3650060).
+[04.11.2026 19:57:42:613 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for SeasonPass2: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:614 - System][Message]: DLC AppearancePack is available through Steam (ID 3650800).
+[04.11.2026 19:57:42:614 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for AppearancePack: purchased = True, download = Loaded, mounted = True
+[04.11.2026 19:57:42:614 - System][Message]: DLC DeluxePack is not available through Steam (ID 2682660).
+[04.11.2026 19:57:42:614 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for DeluxePack: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:614 - System][Message]: DLC LimitedOutfit is not available through Steam (ID 2696650).
+[04.11.2026 19:57:42:614 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for LimitedOutfit: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:614 - System][Message]: DLC VoidfarerPack is not available through Steam (ID 2682670).
+[04.11.2026 19:57:42:614 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for VoidfarerPack: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:615 - System][Message]: DLC FoundersPack is not available through Steam (ID 2700400).
+[04.11.2026 19:57:42:615 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for FoundersPack: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:615 - System][Message]: DLC DarktideCollab is not available through Steam (ID 3672730).
+[04.11.2026 19:57:42:615 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for DarktideCollab: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:615 - System][Message]: DLC DLC3TheInfiniteMuseion is not available through Steam (ID 4226770).
+[04.11.2026 19:57:42:615 - StoreManager][Message]: [DlcStoreSteam] DlcStatus for DLC3TheInfiniteMuseion: purchased = False, download = NotLoaded, mounted = False
+[04.11.2026 19:57:42:628 - System][Message]: GameStarter.StartGame: Total bundles loaded: 0.0 MB
+[04.11.2026 19:57:42:628 - System][Message]: GameStarter.StartGame: Localization Initialized
+[04.11.2026 19:57:42:639 - System][Message]: NewGamePreset setter | old= | new=VoidshipOfficersDeck_Start_Preset
+[04.11.2026 19:57:42:639 - System][Message]: ImportSave setter | old= | new=
+[04.11.2026 19:57:42:639 - System][Message]: GameStarter.StartGame: Initialized new game preset VoidshipOfficersDeck_Start_Preset
+[04.11.2026 19:57:42:639 - System][Message]: GameStarter.StartGame: starting loading UI_Common_Scene
+[04.11.2026 19:57:42:640 - System][Message]: GameStarter.StartGame: starting loading LoadingScreen
+[04.11.2026 19:57:42:735 - System][Message]: GameStarter.StartGame: finished loading UI_Common_Scene
+[04.11.2026 19:57:43:005 - Camera][Message]: Camera UICamera(Clone) (UnityEngine.Camera)(Ui) added to camera stack registry
+[04.11.2026 19:57:43:008 - Camera][Message]: Camera stack updated
+[04.11.2026 19:57:43:057 - System][Message]: GameStarter.StartGame: finished loading LoadingScreen
+[04.11.2026 19:57:43:089 - Steam][Message]: Loaded registry (version: 36)
+[04.11.2026 19:57:43:091 - SaveManager][Message]: Started new update task
+[04.11.2026 19:57:43:091 - System][Message]: GameStarter.StartGame: starting loading MainMenu
+[04.11.2026 19:57:43:142 - LocalizationManager][Message]: Initialize in progress.
+[04.11.2026 19:57:43:144 - LocalizationManager][Message]: Loading localization packs...
+[04.11.2026 19:57:43:145 - LocalizationManager][Message]: Loading Sound Pack Async...
+[04.11.2026 19:57:43:145 - LocalizationManager][Message]: Loading enGB Pack Async...
+[04.11.2026 19:57:43:145 - LocalizationManager][Message]: Loading Sound Pack Started.
+[04.11.2026 19:57:43:145 - LocalizationManager][Message]: Loading enGB Pack Started.
+[04.11.2026 19:57:43:171 - LocalizationManager][Message]: Loaded localization pack Sound
+[04.11.2026 19:57:43:175 - UI][Message]: [MonoSingleton] There is no object of type Owlcat.Runtime.UniRx.DelayedInvokerCoroutineRunner. Creating new.
+[04.11.2026 19:57:43:261 - Steam][Message]: Downloaded remote registry (version: 36)
+[04.11.2026 19:57:43:367 - LocalizationManager][Message]: Loaded localization pack enGB
+[04.11.2026 19:57:43:393 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:433 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:434 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:585 - Default][Message]: Context: a6bcda106bf8fd44da4286ee04a3ad8f
+[04.11.2026 19:57:43:585 - Unity][Warning]: Couldn't create a Convex Mesh from source mesh, within the maximum polygons limit (256). The partial hull will be used. Consider simplifying your mesh. Source mesh name: Shield
+Couldn't create a Convex Mesh from source mesh, within the maximum polygons limit (256). The partial hull will be used. Consider simplifying your mesh. Source mesh name: Shield
+
+[04.11.2026 19:57:43:600 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:642 - UnityModManager][Message]: [RogueTraderBrevity]  short dialogue on 39649 lines
+[04.11.2026 19:57:43:685 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:687 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:771 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:804 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:805 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:868 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:892 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:43:893 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 19:57:44:128 - MainMenuLight][Message]: MainMenuAnimationsController.Awake()
+[04.11.2026 19:57:44:128 - MainMenuLight][Message]: MainMenuAnimationsController.OnEnable()
+[04.11.2026 19:57:44:128 - Camera][Message]: Camera MainCamera (UnityEngine.Camera)(Main) added to camera stack registry
+[04.11.2026 19:57:44:128 - Camera][Message]: Camera stack updated
+[04.11.2026 19:57:44:148 - System][Message]: MainMenu.Start()
+[04.11.2026 19:57:44:148 - MainMenuLight][Message]: MainMenuAnimationsController.Start()
+[04.11.2026 19:57:44:167 - System][Message]: MainMenu.Update(): Applying Graphics Settings
+[04.11.2026 19:57:44:167 - System][Message]: MainMenu.Update(): Applied Graphics Settings
+[04.11.2026 19:57:44:167 - MainMenuLight][Message]: MainMenuBoard.CalculateCameraPositions()
+[04.11.2026 19:57:44:168 - Unity][Warning]: Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+[04.11.2026 19:57:44:171 - System][Message]: Initializing terms of use window...
+[04.11.2026 19:57:44:206 - UI][Message]: Downloading introductory text from URL: https://owlcat.games/raw/hmpEuY
+[04.11.2026 19:57:44:217 - System][Message]: GameStarter.StartGame: finished loading MainMenu
+[04.11.2026 19:57:44:735 - System][Message]: GameStarter.StartGame finished
+[04.11.2026 19:57:44:750 - Net][Message]: [NetGame][FSM] Fire: ToPlatformInitializing
+[04.11.2026 19:57:44:750 - Net][Message]: [NetGame][FSM] Process: ToPlatformInitializing, PlatformNotInitialized -> PlatformInitializing
+[04.11.2026 19:57:44:750 - Net][Message]: [NetGame][FSM] State changed: PlatformNotInitialized -> PlatformInitializing
+[04.11.2026 19:57:44:753 - Net][Message]: [SteamPlatformInvite.TryGetInviteRoom] x1 line=''
+[04.11.2026 19:57:44:754 - Net][Message]: [SteamPlatformInvite] ParseString failed! input is null or empty
+[04.11.2026 19:57:44:754 - Net][Message]: [Invite] CheckAvailableInvite: no invite.
+[04.11.2026 19:57:44:754 - Net][Message]: [NetGame][FSM] Fire: ToPlatformInitialized
+[04.11.2026 19:57:44:754 - Net][Message]: [NetGame][FSM] Process: ToPlatformInitialized, PlatformInitializing -> PlatformInitialized
+[04.11.2026 19:57:44:754 - Net][Message]: [NetGame][FSM] State changed: PlatformInitializing -> PlatformInitialized
+[04.11.2026 19:57:44:758 - System][Message]: Start Hide Logo Animation
+[04.11.2026 19:57:50:038 - Net][Message]: [NetGame][FSM] Fire: ToNetInitialization
+[04.11.2026 19:57:50:038 - Net][Message]: [NetGame][FSM] Process: ToNetInitialization, PlatformInitialized -> NetInitializing
+[04.11.2026 19:57:50:038 - Net][Message]: [NetGame][FSM] State changed: PlatformInitialized -> NetInitializing
+[04.11.2026 19:57:50:038 - Net][Message]: NET LOBBY STATE CHANGE: NetInitializing
+[04.11.2026 19:57:50:039 - Net][Message]: Creating PhotonManager Instance...
+[04.11.2026 19:57:50:057 - Net][Message]: [SteamAuthenticationService.GetAuthDataImpl] callback registered
+[04.11.2026 19:57:50:057 - Net][Message]: [SteamAuthenticationService.GetAuthDataImpl] request session ticket
+[04.11.2026 19:57:50:128 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:57:50:129 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:57:50:129 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:57:50:129 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:57:50:129 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:57:50:129 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:57:50:294 - Net][Message]: [SteamAuthenticationService.RegisterCallback] Result=k_EResultOK
+[04.11.2026 19:57:50:302 - Net][Message]: OnStateChanged(PeerCreated, ConnectingToNameServer)
+[04.11.2026 19:57:50:302 - Net][Message]: Photon AppId='8181c6c2...' AppVersion=1.6.1.514-0.0.1 IsReleaseAppId='True'
+[04.11.2026 19:57:50:509 - Net][Message]: OnStateChanged(ConnectingToNameServer, ConnectedToNameServer)
+[04.11.2026 19:57:52:235 - Net][Message]: OnStateChanged(ConnectedToNameServer, Authenticating)
+[04.11.2026 19:57:52:331 - Net][Message]: OnStateChanged(Authenticating, DisconnectingFromNameServer)
+[04.11.2026 19:57:52:333 - Net][Message]: OnStateChanged(DisconnectingFromNameServer, ConnectingToMasterServer)
+[04.11.2026 19:57:52:693 - Net][Message]: OnStateChanged(ConnectingToMasterServer, Authenticating)
+[04.11.2026 19:57:52:755 - Net][Message]: OnStateChanged(Authenticating, ConnectedToMasterServer)
+[04.11.2026 19:57:52:755 - Net][Message]: [NetGame][FSM] Fire: ToNetInitialized
+[04.11.2026 19:57:52:755 - Net][Message]: [NetGame][FSM] Process: ToNetInitialized, NetInitializing -> NetInitialized
+[04.11.2026 19:57:52:757 - Net][Message]: [NetGame][FSM] State changed: NetInitializing -> NetInitialized
+[04.11.2026 19:57:52:758 - Net][Message]: NET LOBBY STATE CHANGE: NetInitialized
+[04.11.2026 19:57:52:771 - Net][Message]: [NetGame.ChangeRegion] Already connected to region 'usw'
+[04.11.2026 19:57:58:401 - Net][Message]: NET LOBBY STATE DISPOSE
+[04.11.2026 19:58:50:054 - Net][Message]: [LogStats] rtt=55 sendDiff=7, recvDiff=280, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 19:58:58:408 - Net][Message]: [PhotonManager.Update] Idle state, disconnecting
+[04.11.2026 19:58:58:408 - Net][Message]: OnStateChanged(ConnectedToMasterServer, Disconnecting)
+[04.11.2026 19:58:58:415 - Net][Message]: OnStateChanged(Disconnecting, Disconnected)
+[04.11.2026 19:58:58:415 - Net][Message]: PhotonManager.OnDisconnected() cause=DisconnectByClientLogic
+[04.11.2026 19:58:58:416 - Net][Message]: [NetGame.StopPlaying] shouldLeave=True, reason=OnDisconnected
+[04.11.2026 19:58:58:416 - Net][Message]: [NetGame][FSM] Fire: ToStopPlaying
+[04.11.2026 19:58:58:416 - Net][Message]: [NetGame][FSM] Process: ToStopPlaying, NetInitialized -> StopPlaying
+[04.11.2026 19:58:58:416 - Net][Message]: [NetGame][FSM] State changed: NetInitialized -> StopPlaying
+[04.11.2026 19:58:58:416 - Net][Message]: [PhotonManager.LeaveRoomAsync] leave not needed
+[04.11.2026 19:58:58:416 - Net][Message]: [PhotonManager.ClearState]
+[04.11.2026 19:58:58:416 - Net][Message]: [LobbyNetManager.OnLeave]
+[04.11.2026 19:58:58:417 - Net][Message]: [StopPlayingState.WaitPhotonStableState]
+[04.11.2026 19:58:58:417 - Net][Message]: [StopPlayingState.OnEnter] end
+[04.11.2026 19:58:58:417 - Net][Message]: [NetGame][FSM] Fire: NoConnection
+[04.11.2026 19:58:58:417 - Net][Message]: [NetGame][FSM] Process: NoConnection, StopPlaying -> PlatformInitialized
+[04.11.2026 19:58:58:418 - Net][Message]: [NetGame][FSM] State changed: StopPlaying -> PlatformInitialized
+[04.11.2026 19:59:07:082 - Net][Message]: [NetGame][FSM] Fire: ToNetInitialization
+[04.11.2026 19:59:07:082 - Net][Message]: [NetGame][FSM] Process: ToNetInitialization, PlatformInitialized -> NetInitializing
+[04.11.2026 19:59:07:082 - Net][Message]: [NetGame][FSM] State changed: PlatformInitialized -> NetInitializing
+[04.11.2026 19:59:07:082 - Net][Message]: NET LOBBY STATE CHANGE: NetInitializing
+[04.11.2026 19:59:07:084 - Net][Message]: [SteamAuthenticationService.GetAuthDataImpl] callback registered
+[04.11.2026 19:59:07:084 - Net][Message]: [SteamAuthenticationService.GetAuthDataImpl] request session ticket
+[04.11.2026 19:59:07:125 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:59:07:125 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:59:07:125 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:59:07:125 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:59:07:125 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:59:07:125 - Net][Message]: GamerTagAndNameBaseView SET NAME 
+[04.11.2026 19:59:07:245 - Net][Message]: [SteamAuthenticationService.RegisterCallback] Result=k_EResultOK
+[04.11.2026 19:59:07:246 - Net][Message]: OnStateChanged(Disconnected, ConnectingToNameServer)
+[04.11.2026 19:59:07:246 - Net][Message]: Photon AppId='8181c6c2...' AppVersion=1.6.1.514-0.0.1 IsReleaseAppId='True'
+[04.11.2026 19:59:07:420 - Net][Message]: OnStateChanged(ConnectingToNameServer, ConnectedToNameServer)
+[04.11.2026 19:59:09:231 - Net][Message]: OnStateChanged(ConnectedToNameServer, Authenticating)
+[04.11.2026 19:59:09:336 - Net][Message]: OnStateChanged(Authenticating, DisconnectingFromNameServer)
+[04.11.2026 19:59:09:337 - Net][Message]: OnStateChanged(DisconnectingFromNameServer, ConnectingToMasterServer)
+[04.11.2026 19:59:09:648 - Net][Message]: IconLarge already exists! Skipping for UserId='76561198059612112'
+[04.11.2026 19:59:09:718 - Net][Message]: OnStateChanged(ConnectingToMasterServer, Authenticating)
+[04.11.2026 19:59:09:759 - Net][Message]: OnStateChanged(Authenticating, ConnectedToMasterServer)
+[04.11.2026 19:59:09:759 - Net][Message]: [NetGame][FSM] Fire: ToNetInitialized
+[04.11.2026 19:59:09:759 - Net][Message]: [NetGame][FSM] Process: ToNetInitialized, NetInitializing -> NetInitialized
+[04.11.2026 19:59:09:759 - Net][Message]: [NetGame][FSM] State changed: NetInitializing -> NetInitialized
+[04.11.2026 19:59:09:759 - Net][Message]: NET LOBBY STATE CHANGE: NetInitialized
+[04.11.2026 19:59:09:772 - Net][Message]: [NetGame.ChangeRegion] Already connected to region 'usw'
+[04.11.2026 19:59:50:058 - Net][Message]: [LogStats] rtt=54 sendDiff=7, recvDiff=152, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 20:00:50:064 - Net][Message]: [LogStats] rtt=54 sendDiff=6, recvDiff=59, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 20:01:50:070 - Net][Message]: [LogStats] rtt=53 sendDiff=7, recvDiff=892, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 20:02:50:077 - Net][Message]: [LogStats] rtt=51 sendDiff=7, recvDiff=609, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 20:03:50:082 - Net][Message]: [LogStats] rtt=52 sendDiff=7, recvDiff=415, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 20:04:50:083 - Net][Message]: [LogStats] rtt=53 sendDiff=7, recvDiff=304, Longest delta between Send: 0ms Dispatch: 0ms. Longest callback OnEv: 0=0ms OnResp: 0=0ms. Calls of Send: 0 Dispatch: 0.
+[04.11.2026 20:05:27:353 - Net][Message]: [Invite] Accepting invite started... s='us' r='v3rms0bcb'
+[04.11.2026 20:05:27:354 - Net][Message]: [Invite] Waiting for stable room state, current=NetInitialized
+[04.11.2026 20:05:27:355 - Net][Message]: [Invite] Waiting for NetInitialized state, current=NetInitialized
+[04.11.2026 20:05:27:355 - Net][Message]: [Invite] Changing region from usw to us.
+[04.11.2026 20:05:27:355 - Net][Message]: [NetGame][FSM] Fire: ChangeRegion
+[04.11.2026 20:05:27:355 - Net][Message]: [NetGame][FSM] Process: ChangeRegion, NetInitialized -> ChangingRegion
+[04.11.2026 20:05:27:355 - Net][Message]: [NetGame][FSM] State changed: NetInitialized -> ChangingRegion
+[04.11.2026 20:05:27:356 - Net][Message]: NET LOBBY STATE CHANGE: ChangingRegion
+[04.11.2026 20:05:27:356 - Net][Message]: [SteamAuthenticationService.GetAuthDataImpl] callback registered
+[04.11.2026 20:05:27:356 - Net][Message]: [SteamAuthenticationService.GetAuthDataImpl] request session ticket
+[04.11.2026 20:05:27:356 - Net][Message]: [InviteNetManager.RunOperation] #1 Run AcceptInvite
+[04.11.2026 20:05:27:539 - Net][Message]: [SteamAuthenticationService.RegisterCallback] Result=k_EResultOK
+[04.11.2026 20:05:27:540 - Net][Message]: Connect to region 'us'.
+[04.11.2026 20:05:27:541 - Net][Message]: OnStateChanged(ConnectedToMasterServer, ConnectingToNameServer)
+[04.11.2026 20:05:27:541 - Net][Message]: OnStateChanged(ConnectingToNameServer, Disconnected)
+[04.11.2026 20:05:27:541 - Net][Message]: PhotonManager.OnDisconnected() cause=None
+[04.11.2026 20:05:27:541 - Net][Message]: [NetGame.StopPlaying] shouldLeave=True, reason=OnDisconnected
+[04.11.2026 20:05:27:541 - Net][Message]: [NetGame][FSM] Fire: ToStopPlaying
+[04.11.2026 20:05:27:541 - Net][Message]: [NetGame][FSM] Ignore trigger ToStopPlaying from ChangingRegion
+[04.11.2026 20:05:27:798 - Net][Message]: OnStateChanged(Disconnected, ConnectedToNameServer)
+[04.11.2026 20:05:27:798 - Net][Message]: OnStateChanged(ConnectedToNameServer, Authenticating)
+[04.11.2026 20:05:27:880 - Net][Message]: OnStateChanged(Authenticating, DisconnectingFromNameServer)
+[04.11.2026 20:05:27:881 - Net][Message]: OnStateChanged(DisconnectingFromNameServer, ConnectingToMasterServer)
+[04.11.2026 20:05:28:353 - Net][Message]: IconLarge already exists! Skipping for UserId='76561198059612112'
+[04.11.2026 20:05:28:492 - Net][Message]: OnStateChanged(ConnectingToMasterServer, Authenticating)
+[04.11.2026 20:05:28:624 - Net][Message]: OnStateChanged(Authenticating, ConnectedToMasterServer)
+[04.11.2026 20:05:28:624 - Net][Message]: [NetGame][FSM] Fire: ChangeRegionSuccess
+[04.11.2026 20:05:28:624 - Net][Message]: [NetGame][FSM] Process: ChangeRegionSuccess, ChangingRegion -> NetInitialized
+[04.11.2026 20:05:28:624 - Net][Message]: [NetGame][FSM] State changed: ChangingRegion -> NetInitialized
+[04.11.2026 20:05:28:625 - Net][Message]: NET LOBBY STATE CHANGE: NetInitialized
+[04.11.2026 20:05:28:625 - Net][Message]: [Invite] Joining room v3rms0bcb
+[04.11.2026 20:05:28:625 - Net][Message]: [NetGame][FSM] Fire: JoinLobby
+[04.11.2026 20:05:28:625 - Net][Message]: [NetGame][FSM] Process: JoinLobby, NetInitialized -> JoiningLobby
+[04.11.2026 20:05:28:625 - Net][Message]: [NetGame][FSM] State changed: NetInitialized -> JoiningLobby
+[04.11.2026 20:05:28:625 - Net][Message]: NET LOBBY STATE CHANGE: JoiningLobby
+[04.11.2026 20:05:28:625 - Net][Message]: LobbyState None->Connecting
+[04.11.2026 20:05:28:626 - Net][Message]: Joining room 'v3rms0bcb'...
+[04.11.2026 20:05:28:626 - Net][Message]: OnStateChanged(ConnectedToMasterServer, Joining)
+[04.11.2026 20:05:28:763 - Net][Message]: OnStateChanged(Joining, DisconnectingFromMasterserver)
+[04.11.2026 20:05:28:764 - Net][Message]: OnStateChanged(DisconnectingFromMasterserver, ConnectingToGameServer)
+[04.11.2026 20:05:29:319 - Net][Message]: OnStateChanged(ConnectingToGameServer, Authenticating)
+[04.11.2026 20:05:29:416 - Net][Message]: OnStateChanged(Authenticating, Joining)
+[04.11.2026 20:05:29:529 - Net][Message]: OnStateChanged(Joining, Joined)
+[04.11.2026 20:05:29:529 - Net][Message]: PhotonManager.OnJoinedRoom()
+[04.11.2026 20:05:29:530 - Net][Message]: [JoiningRoomState.OnJoined]
+[04.11.2026 20:05:29:530 - Net][Message]: LobbyState Connecting->InLobby
+[04.11.2026 20:05:29:530 - Net][Message]: Connection to Room established.
+[04.11.2026 20:05:29:530 - Net][Message]: Downloading settings...
+[04.11.2026 20:05:29:530 - Net][Message]: Applying settings...
+[04.11.2026 20:05:29:541 - Net][Message]: All settings was applied!
+[04.11.2026 20:05:29:541 - Net][Message]: Waiting for LoadSave msg...
+[04.11.2026 20:05:29:541 - Net][Message]: [NetGame][FSM] Fire: EnterLobbySuccess
+[04.11.2026 20:05:29:541 - Net][Message]: [NetGame][FSM] Process: EnterLobbySuccess, JoiningLobby -> InLobby
+[04.11.2026 20:05:29:541 - Net][Message]: [NetGame][FSM] State changed: JoiningLobby -> InLobby
+[04.11.2026 20:05:29:542 - Net][Message]: GamerTagAndNameBaseView SET NAME GideonKain
+[04.11.2026 20:05:29:542 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GideonKain
+[04.11.2026 20:05:29:544 - Net][Message]: NetLobbyPlayerVM SET USER ID EMPTY STRING
+[04.11.2026 20:05:29:545 - Net][Message]: NET LOBBY STATE CHANGE: InLobby
+[04.11.2026 20:05:29:548 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GideonKain
+[04.11.2026 20:05:29:548 - Net][Message]: GamerTagAndNameBaseView SET NAME GunGreenEyes
+[04.11.2026 20:05:29:548 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GunGreenEyes
+[04.11.2026 20:05:29:549 - Net][Message]: [DLC] Uploading DLC list...
+[04.11.2026 20:05:29:552 - Net][Message]: [DLC] Available DLCs x4
+[04.11.2026 20:05:29:552 - Net][Message]: [DLC]   0) 4bb05fc2cbcf44848efab539696e644c
+[04.11.2026 20:05:29:552 - Net][Message]: [DLC]   1) 9efebedff0b946bbbd167b96d3bf7ab9
+[04.11.2026 20:05:29:552 - Net][Message]: [DLC]   2) 8c9677df8ab8429da465edcfabd75fe7
+[04.11.2026 20:05:29:552 - Net][Message]: [DLC]   3) d5f4b4bcdb1d4289ab5743121665bed1
+[04.11.2026 20:05:29:553 - Net][Message]: [DLC] OnPlayerUpdate 76561198022398620 x4
+[04.11.2026 20:05:29:553 - Net][Message]: [DLC]   0) 4bb05fc2cbcf44848efab539696e644c
+[04.11.2026 20:05:29:553 - Net][Message]: [DLC]   1) 9efebedff0b946bbbd167b96d3bf7ab9
+[04.11.2026 20:05:29:553 - Net][Message]: [DLC]   2) 8c9677df8ab8429da465edcfabd75fe7
+[04.11.2026 20:05:29:553 - Net][Message]: [DLC]   3) d5f4b4bcdb1d4289ab5743121665bed1
+[04.11.2026 20:05:29:555 - Net][Message]: [DLC] DLCsInLobby x4
+[04.11.2026 20:05:29:555 - Net][Message]: [DLC]   0) 4bb05fc2cbcf44848efab539696e644c
+[04.11.2026 20:05:29:555 - Net][Message]: [DLC]   1) 9efebedff0b946bbbd167b96d3bf7ab9
+[04.11.2026 20:05:29:555 - Net][Message]: [DLC]   2) 8c9677df8ab8429da465edcfabd75fe7
+[04.11.2026 20:05:29:555 - Net][Message]: [DLC]   3) d5f4b4bcdb1d4289ab5743121665bed1
+[04.11.2026 20:05:29:557 - UI][Message]: [NetLobbyPlayerVM.RefreshDLCsList] DLCs for user='76561198059612112' not found!
+[04.11.2026 20:05:29:557 - UI][Message]: [NetLobbyPlayerVM.RefreshDLCsList] DLCs for user='76561198059612112' not found!
+[04.11.2026 20:05:29:558 - Net][Message]: [Mod] Uploading Mod list...
+[04.11.2026 20:05:29:559 - Net][Message]: [Mod] Available Mods x3
+[04.11.2026 20:05:29:559 - Net][Message]: [Mod]   0) MicroPatches-1.21.1
+[04.11.2026 20:05:29:559 - Net][Message]: [Mod]   1) RogueTrader.Overwatch-4.0.0
+[04.11.2026 20:05:29:559 - Net][Message]: [Mod]   2) RogueTraderBrevity-3.0.0
+[04.11.2026 20:05:29:562 - UI][Message]: [NetLobbyPlayerVM.RefreshDLCsList] DLCs for user='76561198059612112' not found!
+[04.11.2026 20:05:29:564 - Net][Message]: [Mod] OnPlayerUpdate 76561198022398620 x3
+[04.11.2026 20:05:29:564 - Net][Message]: [Mod]   0) MicroPatches-1.21.1
+[04.11.2026 20:05:29:564 - Net][Message]: [Mod]   1) RogueTrader.Overwatch-4.0.0
+[04.11.2026 20:05:29:564 - Net][Message]: [Mod]   2) RogueTraderBrevity-3.0.0
+[04.11.2026 20:05:29:564 - Net][Message]: Applying selected SaveInfo...
+[04.11.2026 20:05:29:564 - Net][Message]: Room SaveInfo was not found!
+[04.11.2026 20:05:29:574 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GideonKain
+[04.11.2026 20:05:29:574 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GunGreenEyes
+[04.11.2026 20:05:29:671 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GideonKain
+[04.11.2026 20:05:29:671 - Net][Message]: NetLobbyPlayerVM SET NICKNAME GunGreenEyes
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC] OnPlayerUpdate 76561198059612112 x4
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   0) 4bb05fc2cbcf44848efab539696e644c
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   1) 9efebedff0b946bbbd167b96d3bf7ab9
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   2) 8c9677df8ab8429da465edcfabd75fe7
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   3) d5f4b4bcdb1d4289ab5743121665bed1
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC] DLCsInLobby x4
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   0) 4bb05fc2cbcf44848efab539696e644c
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   1) 9efebedff0b946bbbd167b96d3bf7ab9
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   2) 8c9677df8ab8429da465edcfabd75fe7
+[04.11.2026 20:05:29:671 - Net][Message]: [DLC]   3) d5f4b4bcdb1d4289ab5743121665bed1
+[04.11.2026 20:05:29:671 - Net][Message]: [Mod] OnPlayerUpdate 76561198059612112 x3
+[04.11.2026 20:05:29:671 - Net][Message]: [Mod]   0) MicroPatches-1.21.1
+[04.11.2026 20:05:29:671 - Net][Message]: [Mod]   1) RogueTrader.Overwatch-4.0.0
+[04.11.2026 20:05:29:671 - Net][Message]: [Mod]   2) RogueTraderBrevity-3.0.0
+[04.11.2026 20:05:32:969 - Net][Message]: [NetGame.OnSaveReceived] from PhotonActorNumber 1, state=InLobby
+[04.11.2026 20:05:32:969 - Net][Message]: [NetGame][FSM] Fire: ToDownloadSaveAndLoading
+[04.11.2026 20:05:32:969 - Net][Message]: [NetGame][FSM] Process: ToDownloadSaveAndLoading, InLobby -> DownloadSaveAndLoading
+[04.11.2026 20:05:32:969 - Net][Message]: [NetGame][FSM] State changed: InLobby -> DownloadSaveAndLoading
+[04.11.2026 20:05:32:969 - Net][Message]: NET LOBBY STATE CHANGE: DownloadSaveAndLoading
+[04.11.2026 20:05:32:969 - Net][Message]: LobbyState InLobby->Loading
+[04.11.2026 20:05:32:969 - Net][Message]: LobbyState Loading->Playing
+[04.11.2026 20:05:32:970 - System][Message]: Show loading screen: Kingmaker.Code.UI.MVVM.VM.LoadingScreen.LoadingScreenRootVM
+[04.11.2026 20:05:32:980 - System][Message]: Start loading process: <Load>d__4
+[04.11.2026 20:05:32:982 - Net][Message]: FillAllPortraitsGuid
+[04.11.2026 20:05:32:982 - Net][Message]: DownloadSave started...
+[04.11.2026 20:05:32:986 - Unity][Error]: Material 'FX_UI_Loading_Glitch' with Shader 'UI/FX/FX_UI_Loading_Glitch' doesn't have a texture property '_MainTex'
+[04.11.2026 20:05:33:301 - Net][Message]: [PhotonManager.CloseRoom] ApplyActorNumbersAtStart: [PhotonActorNumber -1, PhotonActorNumber 1, PhotonActorNumber 2]
+[04.11.2026 20:05:33:301 - Net][Message]: [DLC] DLCsInGame x4
+[04.11.2026 20:05:33:301 - Net][Message]: [DLC]   0) 4bb05fc2cbcf44848efab539696e644c
+[04.11.2026 20:05:33:301 - Net][Message]: [DLC]   1) 9efebedff0b946bbbd167b96d3bf7ab9
+[04.11.2026 20:05:33:301 - Net][Message]: [DLC]   2) 8c9677df8ab8429da465edcfabd75fe7
+[04.11.2026 20:05:33:301 - Net][Message]: [DLC]   3) d5f4b4bcdb1d4289ab5743121665bed1
+[04.11.2026 20:05:33:302 - Net][Message]: Applying settings...
+[04.11.2026 20:05:33:302 - Net][Message]: All settings was applied!
+[04.11.2026 20:05:33:482 - Net][Message]: [DataTransporter.OnMessage] create new receiver (24) from PhotonActorNumber 1
+[04.11.2026 20:05:33:485 - Net][Message]: [DataReceiver.OnSaveMetaReceived] PhotonActorNumber 1, N=1, len=1329488
+[04.11.2026 20:05:33:656 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 49152/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:33:754 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 98304/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:33:941 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 147456/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:34:164 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 196608/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:34:386 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 245760/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:34:601 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 294912/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:34:822 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 344064/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:35:024 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 393216/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:35:247 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 442368/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:35:448 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 491520/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:35:670 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 540672/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:35:865 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 589824/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:36:080 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 638976/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:36:302 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 688128/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:36:504 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 737280/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:36:726 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 786432/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:36:927 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 835584/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:37:150 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 884736/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:37:365 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 933888/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:37:587 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 983040/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:37:809 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1032192/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:38:011 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1081344/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:38:232 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1130496/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:38:434 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1179648/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:38:657 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1228800/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:38:851 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1277952/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:39:066 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1327104/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:39:066 - Net][Message]: [DataReceiver.OnDataReceived] Bytes 1329488/1329488 received, PhotonActorNumber 1, N=1
+[04.11.2026 20:05:39:067 - Net][Message]: Downloading process completed!
+[04.11.2026 20:05:39:067 - Net][Message]: Repacking data...
+[04.11.2026 20:05:39:330 - Net][Message]: Saving to file... C:/Users/JRusnack/AppData/Local/Temp/Owlcat Games/Warhammer 40000 Rogue Trader/net_save_4b31b8ad92353a02.zks
+[04.11.2026 20:05:39:337 - Net][Message]: Save Id ab165f5943f44f779104889daa55d485
+[04.11.2026 20:05:39:341 - System][Message]: Enqueue loading process: <EnterGameCoroutine>d__49s
+[04.11.2026 20:05:39:344 - System][Message]: Loading process finished '<Load>d__4' duration: 6.3631865s)
+[04.11.2026 20:05:39:345 - System][Message]: Callback execution duration: 1.4E-06s
+[04.11.2026 20:05:39:345 - System][Message]: Dequeue loading process: <EnterGameCoroutine>d__49
+[04.11.2026 20:05:39:345 - System][Message]: Start loading process: <EnterGameCoroutine>d__49
+[04.11.2026 20:05:39:390 - Net][Message]: [NetGame][FSM] Fire: ToPlatformInitializing
+[04.11.2026 20:05:39:390 - Net][Message]: [NetGame][FSM] Ignore trigger ToPlatformInitializing from DownloadSaveAndLoading
+[04.11.2026 20:05:39:391 - Camera][Error]: Camera with type Main is already registered
+[04.11.2026 20:05:39:391 - Camera][Message]: Camera MainCamera (UnityEngine.Camera)(Main) added to camera stack registry
+[04.11.2026 20:05:39:391 - Camera][Message]: Camera stack updated
+[04.11.2026 20:05:39:392 - System][Message]: GameCore logger starting
+[04.11.2026 20:05:39:394 - Mods][Message]: Starting Steam Workshop Integration.
+[04.11.2026 20:05:39:395 - Mods][Message]: Starting OwlcatUnityModManager
+[04.11.2026 20:05:39:395 - UnityModManager][Message]: Owlcat UnityModManager.dll is already set up.
+[04.11.2026 20:05:39:395 - UnityModManager][Message]: Cancel start. Already started.
+[04.11.2026 20:05:39:395 - Mods][Message]:  UnityModManagerAdapter.Instance.TryStart
+[04.11.2026 20:05:39:395 - Mods][Message]: Starting Owlcat Mod Manager
+[04.11.2026 20:05:39:395 - Mods][Message]: Owlcat Mod Manager finished initialization
+[04.11.2026 20:05:39:395 - Mods][Message]: Mods info: used mods count -3, external umm - False, playing with mods - True
+[04.11.2026 20:05:39:395 - System][Message]: Game.Instance.Initialize();
+[04.11.2026 20:05:39:395 - Default][Message]: Initializing Game. Version: 1.6.1.514
+[04.11.2026 20:05:39:396 - LocalizationManager][Message]: Initialize in progress.
+[04.11.2026 20:05:39:397 - LocalizationManager][Message]: Loading localization packs...
+[04.11.2026 20:05:39:397 - LocalizationManager][Message]: Loading Sound Pack Async...
+[04.11.2026 20:05:39:397 - LocalizationManager][Message]: Loading enGB Pack Async...
+[04.11.2026 20:05:39:397 - LocalizationManager][Message]: Loading Sound Pack Started.
+[04.11.2026 20:05:39:397 - LocalizationManager][Message]: Loading enGB Pack Started.
+[04.11.2026 20:05:39:409 - LocalizationManager][Message]: Loaded localization pack Sound
+[04.11.2026 20:05:39:489 - SaveManager][Message]: Started new update task
+[04.11.2026 20:05:39:498 - Steam][Message]: Downloaded remote registry (version: 36)
+[04.11.2026 20:05:39:504 - System][Message]: Load Area CommandCenter [save name: Save net_save_4b31b8ad92353a02(Area:CommandCenter,Part:CommandCenter)]
+[04.11.2026 20:05:39:504 - System][Message]: Enqueue loading process: <ConsolePreloadAreaCoroutine>d__38s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <UnloadMainMenuRoutine>d__264s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <UnloadEntitiesCoroutine>d__66s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <UnloadUnusedAssetsCoroutine>d__265s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <DetachFromInstanceImpl>d__272s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <UnloadEntitiesCoroutine>d__66s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <UnloadUnusedAssetsCoroutine>d__265s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <LoadAreaCoroutine>d__39s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <DetachFromInstanceImpl>d__272s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <PreloadUnitResources>d__289s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: EmptyInternalEnumerator`1s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <DetachFromInstanceImpl>d__272s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <AwaitTextureCompression>d__286s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <DetachFromInstanceImpl>d__272s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <AwaitingUserInput>d__311s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: <AwaitingNetwork>d__312s
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: LoadingAreaMarkers
+[04.11.2026 20:05:39:511 - System][Message]: Enqueue loading process: EmptyInternalEnumerator`1s
+[04.11.2026 20:05:39:511 - System][Message]: Loading process finished '<EnterGameCoroutine>d__49' duration: 0.1665386s)
+[04.11.2026 20:05:39:511 - System][Message]: Callback execution duration: 1E-07s
+[04.11.2026 20:05:39:511 - System][Message]: Dequeue loading process: <ConsolePreloadAreaCoroutine>d__38
+[04.11.2026 20:05:39:511 - System][Message]: Start loading process: <ConsolePreloadAreaCoroutine>d__38
+[04.11.2026 20:05:39:519 - System][Message]: Loading process finished '<ConsolePreloadAreaCoroutine>d__38' duration: 0.0073617s)
+[04.11.2026 20:05:39:519 - System][Message]: Callback execution duration: 2.16E-05s
+[04.11.2026 20:05:39:519 - System][Message]: Dequeue loading process: <UnloadMainMenuRoutine>d__264
+[04.11.2026 20:05:39:519 - System][Message]: Start loading process: <UnloadMainMenuRoutine>d__264
+[04.11.2026 20:05:39:539 - History.Items][Message]: 00:00:00 14.04.4710 - DriveManeuver1 (0cee00a6a2134ece976ee68b36b3b96d): item lost
+[04.11.2026 20:05:39:540 - History.Items][Message]: 00:00:00 14.04.4710 - ShieldsCommon1 (32bc21de3caf412687e4f4de3a23e864): item lost
+[04.11.2026 20:05:39:540 - History.Items][Message]: 00:00:00 14.04.4710 - AugerHit1 (2e3aca0941e840ab8dd087be5c069a94): item lost
+[04.11.2026 20:05:39:540 - History.Items][Message]: 00:00:00 14.04.4710 - ArmorEven1 (d224bd5903da49e2b11c5cf663bbf39b): item lost
+[04.11.2026 20:05:39:541 - History.Items][Message]: 00:00:00 14.04.4710 - ArsenalDefault (b7e3298c2b984514b81523f47514cb68): item lost
+[04.11.2026 20:05:39:541 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLong1_Weapon (be242f51ce154c2ca3f80bce46ddde1c): item lost
+[04.11.2026 20:05:39:541 - History.Items][Message]: 00:00:00 14.04.4710 - LauncherBasic1_Weapon (af76b20518564ddf9c6019d035dd979b): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - MacroLight1_Weapon (1a2ba3cdac504d7d8d0590619c669f37): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Weapon (7bdc12cf63124a86b41cc7ca929d015d): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Weapon (7bdc12cf63124a86b41cc7ca929d015d): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - DriveManeuver1 (0cee00a6a2134ece976ee68b36b3b96d): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - ShieldsCommon1 (32bc21de3caf412687e4f4de3a23e864): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - AugerHit1 (2e3aca0941e840ab8dd087be5c069a94): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - ArmorEven1 (d224bd5903da49e2b11c5cf663bbf39b): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - ArsenalDefault (b7e3298c2b984514b81523f47514cb68): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - FounderShip_Autloader_weapon (0358caa9041c469ab3bc3630ee9089bd): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - LauncherBasic1_Weapon (af76b20518564ddf9c6019d035dd979b): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLight0_Weapon (95200d41fd964283b29c9c67880fe12a): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1A_Weapon (f755371dfed041328d6059095b1b233a): item lost
+[04.11.2026 20:05:39:542 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1A_Weapon (f755371dfed041328d6059095b1b233a): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - DriveManeuver1 (0cee00a6a2134ece976ee68b36b3b96d): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - ShieldsEnergy0 (8c430881d05148c983d90cb63723dfe4): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - AugerHit1 (2e3aca0941e840ab8dd087be5c069a94): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - ArmorEven1 (d224bd5903da49e2b11c5cf663bbf39b): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - ArsenalDefault (b7e3298c2b984514b81523f47514cb68): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLong1_Weapon (be242f51ce154c2ca3f80bce46ddde1c): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1B_Weapon (c26ad6be87b54c1bb9350c94bde88eb8): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - MacroLight1_Weapon (1a2ba3cdac504d7d8d0590619c669f37): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - MacroPlasma1A_Weapon (ac6b7fde51814bbfa915a11e13d44cbb): item lost
+[04.11.2026 20:05:39:543 - History.Items][Message]: 00:00:00 14.04.4710 - MacroPlasma1A_Weapon (ac6b7fde51814bbfa915a11e13d44cbb): item lost
+[04.11.2026 20:05:39:549 - Camera][Message]: Camera MainCamera (UnityEngine.Camera)(Main) removed from camera stack registry
+[04.11.2026 20:05:39:549 - Camera][Message]: Camera stack updated
+[04.11.2026 20:05:39:550 - MainMenuLight][Message]: MainMenuAnimationsController.OnDisable()
+[04.11.2026 20:05:39:551 - MainMenuLight][Message]: MainMenuAnimationsController.OnDestroy()
+[04.11.2026 20:05:39:555 - System][Message]: Loading process finished '<UnloadMainMenuRoutine>d__264' duration: 0.035605s)
+[04.11.2026 20:05:39:555 - System][Message]: Callback execution duration: 2.18E-05s
+[04.11.2026 20:05:39:555 - System][Message]: Dequeue loading process: <UnloadEntitiesCoroutine>d__66
+[04.11.2026 20:05:39:555 - System][Message]: Start loading process: <UnloadEntitiesCoroutine>d__66
+[04.11.2026 20:05:39:578 - System][Message]: Loading process finished '<UnloadEntitiesCoroutine>d__66' duration: 0.0231393s)
+[04.11.2026 20:05:39:578 - System][Message]: Callback execution duration: 8.38E-05s
+[04.11.2026 20:05:39:578 - System][Message]: Dequeue loading process: <UnloadUnusedAssetsCoroutine>d__265
+[04.11.2026 20:05:39:578 - System][Message]: Start loading process: <UnloadUnusedAssetsCoroutine>d__265
+[04.11.2026 20:05:39:647 - LocalizationManager][Message]: Loaded localization pack enGB
+[04.11.2026 20:05:39:813 - System][Message]: Loading process finished '<UnloadUnusedAssetsCoroutine>d__265' duration: 0.2355422s)
+[04.11.2026 20:05:39:814 - System][Message]: Callback execution duration: 8.64E-05s
+[04.11.2026 20:05:39:814 - System][Message]: Dequeue loading process: <DetachFromInstanceImpl>d__272
+[04.11.2026 20:05:39:814 - System][Message]: Start loading process: <DetachFromInstanceImpl>d__272
+[04.11.2026 20:05:39:827 - UnityModManager][Message]: [RogueTraderBrevity]  short dialogue on 39649 lines
+[04.11.2026 20:05:40:180 - System][Exception]: Game stopped because of a fatal error
+Newtonsoft.Json.JsonSerializationException: Failed to load blueprint by guid f09f0c2891084ad2abc5bd8113a0eb80
+   at Kingmaker.EntitySystem.Persistence.JsonUtility.BlueprintConverter.ReadJson(Newtonsoft.Json.JsonReader,System.Type,System.Object,Newtonsoft.Json.JsonSerializer) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.DeserializeConvertable(Newtonsoft.Json.JsonConverter,Newtonsoft.Json.JsonReader,System.Type,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonConverter,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonReader,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(System.Object,Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonConverter,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonReader,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(System.Object,Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(System.Collections.IList,Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonArrayContract,Newtonsoft.Json.Serialization.JsonProperty,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.ResolvePropertyAndCreatorValues(Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonReader,System.Type) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObjectUsingCreatorWithParameters(Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.ObjectConstructor`1[System.Object],System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateNewObject(Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonProperty,System.String,System.Boolean&) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonConverter,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonReader,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(System.Object,Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateList(System.Collections.IList,Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonArrayContract,Newtonsoft.Json.Serialization.JsonProperty,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateList(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.SetPropertyValue(Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonConverter,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.JsonReader,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.PopulateObject(System.Object,Newtonsoft.Json.JsonReader,Newtonsoft.Json.Serialization.JsonObjectContract,Newtonsoft.Json.Serialization.JsonProperty,System.String) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateObject(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.CreateValueInternal(Newtonsoft.Json.JsonReader,System.Type,Newtonsoft.Json.Serialization.JsonContract,Newtonsoft.Json.Serialization.JsonProperty,Newtonsoft.Json.Serialization.JsonContainerContract,Newtonsoft.Json.Serialization.JsonProperty,System.Object) (in :0)
+   at Newtonsoft.Json.Serialization.JsonSerializerInternalReader.Deserialize(Newtonsoft.Json.JsonReader,System.Type,System.Boolean) (in :0)
+   at Newtonsoft.Json.JsonSerializer.DeserializeInternal(Newtonsoft.Json.JsonReader,System.Type) (in :0)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(Newtonsoft.Json.JsonReader,System.Type) (in :0)
+   at Newtonsoft.Json.JsonSerializer.Deserialize(Newtonsoft.Json.JsonReader) (in :0)
+   at Kingmaker.Utility.Serialization.JsonExtensions.DeserializeObject(Newtonsoft.Json.JsonSerializer,System.String) (in :0)
+   at Kingmaker.EntitySystem.Persistence.ThreadedGameLoader+<Deserialize>d__7`1[[Kingmaker.EntitySystem.SceneEntitiesState, Code, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]].MoveNext() (in :0)
+   at System.Runtime.ExceptionServices.ExceptionDispatchInfo.Throw() (in :0)
+   at System.Runtime.CompilerServices.TaskAwaiter.ThrowForNonSuccess(System.Threading.Tasks.Task) (in :0)
+   at System.Runtime.CompilerServices.TaskAwaiter.HandleNonSuccessAndDebuggerNotification(System.Threading.Tasks.Task) (in :0)
+   at System.Runtime.CompilerServices.TaskAwaiter.ValidateEnd(System.Threading.Tasks.Task) (in :0)
+   at System.Runtime.CompilerServices.TaskAwaiter`1[[Kingmaker.EntitySystem.SceneEntitiesState, Code, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]].GetResult() (in :0)
+   at Kingmaker.EntitySystem.Persistence.ThreadedGameLoader+<Load>d__0.MoveNext() (in :0)
+ --- Rethrow ---
+System.AggregateException: One or more errors occurred. (Failed to load blueprint by guid f09f0c2891084ad2abc5bd8113a0eb80)
+   at System.Threading.Tasks.Task.ThrowIfExceptional(System.Boolean) (in :0)
+   at System.Threading.Tasks.Task`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].GetResultCore(System.Boolean) (in :0)
+   at System.Threading.Tasks.Task`1[[System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]].get_Result() (in :0)
+   at Kingmaker.EntitySystem.Persistence.SaveManager+<LoadRoutine>d__88.MoveNext() (in :0)
+ --- Rethrow ---
+Kingmaker.Utility.DotNetExtensions.LoadGameException: Exception in loading thread
+   at Kingmaker.EntitySystem.Persistence.SaveManager+<LoadRoutine>d__88.MoveNext() (in :0)
+   at Kingmaker.Game+<DetachFromInstanceImpl>d__272.MoveNext() (in :0)
+   at Kingmaker.EntitySystem.Persistence.LoadingProcess.TickLoading() (in :0)
+   at Kingmaker.EntitySystem.Persistence.LoadingProcess.Tick() (in :0)
+ --- Rethrow ---
+Kingmaker.Utility.DotNetExtensions.LoadGameException
+   at Kingmaker.EntitySystem.Persistence.LoadingProcess.Tick() (in :0)
+   at Kingmaker.Game.Tick() (in :0)
+   at Kingmaker.Runner.Update() (in :0)
+ --- End of Exception Stack Trace ---
+   at Kingmaker.Runner.ReportException(System.Exception) (in :0)
+   at Kingmaker.Runner.Update() (in :0)
+
+[04.11.2026 20:05:40:181 - System][Message]: Start loading process: <LoadMainMenuCoroutine>d__72
+[04.11.2026 20:05:40:186 - System][Message]: Returning to main menu
+[04.11.2026 20:05:40:186 - Net][Message]: [NetGame.StopPlaying] shouldLeave=True, reason=LoadMainMenuCoroutine
+[04.11.2026 20:05:40:186 - Net][Message]: [NetGame][FSM] Fire: ToStopPlaying
+[04.11.2026 20:05:40:186 - Net][Message]: [NetGame][FSM] Process: ToStopPlaying, DownloadSaveAndLoading -> StopPlaying
+[04.11.2026 20:05:40:188 - Net][Message]: [SaveNetManager.ClearState]
+[04.11.2026 20:05:40:188 - Net][Message]: [NetGame][FSM] State changed: DownloadSaveAndLoading -> StopPlaying
+[04.11.2026 20:05:40:188 - Net][Message]: NET LOBBY STATE CHANGE: StopPlaying
+[04.11.2026 20:05:40:188 - Net][Message]: [PhotonManager.LeaveRoomAsync] send message
+[04.11.2026 20:05:40:188 - Net][Message]: OnStateChanged(Joined, Leaving)
+[04.11.2026 20:05:40:220 - Net][Message]: NET LOBBY STATE DISPOSE
+[04.11.2026 20:05:40:222 - Default][Message]: Initializing Game. Version: 1.6.1.514
+[04.11.2026 20:05:40:222 - LocalizationManager][Message]: Initialize in progress.
+[04.11.2026 20:05:40:224 - LocalizationManager][Message]: Loading localization packs...
+[04.11.2026 20:05:40:224 - LocalizationManager][Message]: Loading Sound Pack Async...
+[04.11.2026 20:05:40:224 - LocalizationManager][Message]: Loading enGB Pack Async...
+[04.11.2026 20:05:40:225 - LocalizationManager][Message]: Loading Sound Pack Started.
+[04.11.2026 20:05:40:225 - LocalizationManager][Message]: Loading enGB Pack Started.
+[04.11.2026 20:05:40:230 - Steam][Message]: Loaded registry (version: 36)
+[04.11.2026 20:05:40:230 - SaveManager][Message]: Started new update task
+[04.11.2026 20:05:40:240 - System][Message]: Returning to main menu: game reset
+[04.11.2026 20:05:40:240 - LocalizationManager][Message]: Loaded localization pack Sound
+[04.11.2026 20:05:40:241 - SceneLoader][Message]: Unload scene: BaseMechanics
+[04.11.2026 20:05:40:242 - Steam][Message]: Downloaded remote registry (version: 36)
+[04.11.2026 20:05:40:250 - Camera][Message]: Camera MainCamera (UnityEngine.Camera)(Main) removed from camera stack registry
+[04.11.2026 20:05:40:250 - Camera][Message]: Camera stack updated
+[04.11.2026 20:05:40:252 - System][Message]: Scheduled music for area: 
+[04.11.2026 20:05:40:264 - Bundles][Warning]: Force-Unloaded resource 8fa1dbf96882fb446bddc66c59bddc4d but its bundle is still loaded
+[04.11.2026 20:05:40:485 - LocalizationManager][Message]: Loaded localization pack enGB
+[04.11.2026 20:05:40:659 - LocalizationManager][Message]: Initialize in progress.
+[04.11.2026 20:05:40:660 - LocalizationManager][Message]: Loading localization packs...
+[04.11.2026 20:05:40:660 - LocalizationManager][Message]: Loading Sound Pack Async...
+[04.11.2026 20:05:40:660 - LocalizationManager][Message]: Loading enGB Pack Async...
+[04.11.2026 20:05:40:660 - LocalizationManager][Message]: Loading enGB Pack Started.
+[04.11.2026 20:05:40:660 - LocalizationManager][Message]: Loading Sound Pack Started.
+[04.11.2026 20:05:40:670 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:675 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:684 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLong1_Weapon (be242f51ce154c2ca3f80bce46ddde1c): item found
+[04.11.2026 20:05:40:684 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLong1_Ammo (d3a7694b208c4bf0b94b3bacb6f57032): item found
+[04.11.2026 20:05:40:685 - History.Items][Message]: 00:00:00 14.04.4710 - LauncherBasic1_Weapon (af76b20518564ddf9c6019d035dd979b): item found
+[04.11.2026 20:05:40:686 - History.Items][Message]: 00:00:00 14.04.4710 - TorpedoPlasma_ImpactAmmo (a7658acdba3241919a4baa54c6ebe6c7): item found
+[04.11.2026 20:05:40:686 - History.Items][Message]: 00:00:00 14.04.4710 - MacroLight1_Weapon (1a2ba3cdac504d7d8d0590619c669f37): item found
+[04.11.2026 20:05:40:686 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:687 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Weapon (7bdc12cf63124a86b41cc7ca929d015d): item found
+[04.11.2026 20:05:40:687 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:687 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Weapon (7bdc12cf63124a86b41cc7ca929d015d): item found
+[04.11.2026 20:05:40:688 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:690 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:698 - Net][Message]: OnStateChanged(Leaving, DisconnectingFromGameServer)
+[04.11.2026 20:05:40:699 - Net][Message]: [PhotonManager.ClearState]
+[04.11.2026 20:05:40:699 - Net][Message]: [LobbyNetManager.OnLeave]
+[04.11.2026 20:05:40:699 - Net][Message]: LobbyState Playing->None
+[04.11.2026 20:05:40:699 - Net][Message]: [StopPlayingState.WaitPhotonStableState]
+[04.11.2026 20:05:40:699 - LocalizationManager][Message]: Loaded localization pack Sound
+[04.11.2026 20:05:40:700 - Net][Message]: OnStateChanged(DisconnectingFromGameServer, ConnectingToMasterServer)
+[04.11.2026 20:05:40:718 - UnityModManager][Message]: [RogueTraderBrevity]  short dialogue on 39649 lines
+[04.11.2026 20:05:40:737 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:738 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:739 - History.Items][Message]: 00:00:00 14.04.4710 - FounderShip_Autloader_weapon (0358caa9041c469ab3bc3630ee9089bd): item found
+[04.11.2026 20:05:40:739 - History.Items][Message]: 00:00:00 14.04.4710 - LauncherBasic1_Weapon (af76b20518564ddf9c6019d035dd979b): item found
+[04.11.2026 20:05:40:739 - History.Items][Message]: 00:00:00 14.04.4710 - TorpedoPlasma_ImpactAmmo (a7658acdba3241919a4baa54c6ebe6c7): item found
+[04.11.2026 20:05:40:739 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLight0_Weapon (95200d41fd964283b29c9c67880fe12a): item found
+[04.11.2026 20:05:40:739 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLight0_Ammo (ec40d1ba706c45d2960d2874cdd9a472): item found
+[04.11.2026 20:05:40:740 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1A_Weapon (f755371dfed041328d6059095b1b233a): item found
+[04.11.2026 20:05:40:740 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:740 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1A_Weapon (f755371dfed041328d6059095b1b233a): item found
+[04.11.2026 20:05:40:740 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:741 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:753 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:753 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:754 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLong1_Weapon (be242f51ce154c2ca3f80bce46ddde1c): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - LanceLong1_Ammo (d3a7694b208c4bf0b94b3bacb6f57032): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1B_Weapon (c26ad6be87b54c1bb9350c94bde88eb8): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroLight1_Weapon (1a2ba3cdac504d7d8d0590619c669f37): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroKinetic1_Ammo (3134a0bda65247a2b991a0c926ad8c08): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroPlasma1A_Weapon (ac6b7fde51814bbfa915a11e13d44cbb): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroPlasma1_Ammo (1a1822c332b64f70b41d31d5c0e53277): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroPlasma1A_Weapon (ac6b7fde51814bbfa915a11e13d44cbb): item found
+[04.11.2026 20:05:40:755 - History.Items][Message]: 00:00:00 14.04.4710 - MacroPlasma1_Ammo (1a1822c332b64f70b41d31d5c0e53277): item found
+[04.11.2026 20:05:40:756 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:766 - TechArt][Message]: Rendering Layer Mask changing for each renderer. Contour light for all characters
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='HandSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='ArmorSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='EquipmentSlot`1', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='UsableSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:768 - TechArt][Message]: UpdateBodyEquipmentModel: slot='AugmentSlot', eesCount=0 -> []
+[04.11.2026 20:05:40:880 - MainMenuLight][Message]: MainMenuAnimationsController.Awake()
+[04.11.2026 20:05:40:880 - MainMenuLight][Message]: MainMenuAnimationsController.OnEnable()
+[04.11.2026 20:05:40:880 - Camera][Message]: Camera MainCamera (UnityEngine.Camera)(Main) added to camera stack registry
+[04.11.2026 20:05:40:880 - Camera][Message]: Camera stack updated
+[04.11.2026 20:05:40:881 - System][Message]: MainMenu.Start()
+[04.11.2026 20:05:40:881 - MainMenuLight][Message]: MainMenuAnimationsController.Start()
+[04.11.2026 20:05:40:890 - Unity][Warning]: Parent of RectTransform is being set with parent property. Consider using the SetParent method instead, with the worldPositionStays argument set to false. This will retain local orientation and scale rather than world orientation and scale, which can prevent common UI scaling issues.
+[04.11.2026 20:05:40:892 - System][Message]: Initializing terms of use window...
+[04.11.2026 20:05:40:892 - System][Message]: MainMenu.Update(): Applying Graphics Settings
+[04.11.2026 20:05:40:892 - System][Message]: MainMenu.Update(): Applied Graphics Settings
+[04.11.2026 20:05:40:892 - MainMenuLight][Message]: MainMenuBoard.CalculateCameraPositions()
+[04.11.2026 20:05:40:893 - LocalizationManager][Message]: Loaded localization pack enGB
+[04.11.2026 20:05:40:897 - UI][Message]: Downloading introductory text from URL: https://owlcat.games/raw/hmpEuY
+[04.11.2026 20:05:40:898 - System][Message]: Returning to main menu: game done
+[04.11.2026 20:05:40:898 - System][Message]: Loading process finished '<LoadMainMenuCoroutine>d__72' duration: 0.7158725s)
+[04.11.2026 20:05:40:898 - System][Message]: Callback execution duration: 0.0004575s
+[04.11.2026 20:05:40:898 - System][Message]: Enqueue loading process: <AwaitingCommands>d__313s
+[04.11.2026 20:05:40:898 - System][Message]: Dequeue loading process: <AwaitingCommands>d__313
+[04.11.2026 20:05:40:898 - System][Message]: Start loading process: <AwaitingCommands>d__313
+[04.11.2026 20:05:40:912 - UnityModManager][Message]: [RogueTraderBrevity]  short dialogue on 39649 lines
+[04.11.2026 20:05:40:917 - System][Message]: Loading process finished '<AwaitingCommands>d__313' duration: 0.0193824s)
+[04.11.2026 20:05:40:917 - System][Message]: Callback execution duration: 1E-07s
+[04.11.2026 20:05:40:917 - System][Message]: Loading process is ended in 7.9368547s
+[04.11.2026 20:05:40:918 - System][Message]: Start hide timer
+[04.11.2026 20:05:40:924 - Net][Message]: IconLarge already exists! Skipping for UserId='76561198059612112'
+[04.11.2026 20:05:41:021 - Net][Message]: OnStateChanged(ConnectingToMasterServer, Authenticating)
+[04.11.2026 20:05:41:068 - System][Message]: Hide loading screen: Kingmaker.Code.UI.MVVM.VM.LoadingScreen.LoadingScreenRootVM
+[04.11.2026 20:05:41:069 - Bundles][Warning]: Force-Unloaded resource fc655471519cd74478f4f380740d56c5 but its bundle is still loaded
+[04.11.2026 20:05:41:069 - Bundles][Warning]: Force-Unloaded resource f1c79d040e59b6d4d9ddddd1dc16ffc4 but its bundle is still loaded
+[04.11.2026 20:05:41:120 - System][Message]: Hiding loading screen completed: Kingmaker.Code.UI.MVVM.VM.LoadingScreen.LoadingScreenRootVM
+[04.11.2026 20:05:41:120 - Net][Message]: OnStateChanged(Authenticating, ConnectedToMasterServer)
+[04.11.2026 20:05:41:121 - Net][Message]: [StopPlayingState.OnEnter] end
+[04.11.2026 20:05:41:121 - Net][Message]: [NetGame][FSM] Fire: NoActiveLobby
+[04.11.2026 20:05:41:121 - Net][Message]: [NetGame][FSM] Process: NoActiveLobby, StopPlaying -> NetInitialized
+[04.11.2026 20:05:41:136 - Net][Message]: [NetGame][FSM] State changed: StopPlaying -> NetInitialized
+[04.11.2026 20:05:42:257 - System][Message]: Starting music for area: 
+[04.11.2026 20:05:50:090 - Net][Message]: [LogStats] rtt=99 sendDiff=7, recvDiff=97, Longest delta between Send: 45ms Dispatch: 45ms. Longest callback OnEv: 0=0ms OnResp: 0=1ms. Calls of Send: 1331 Dispatch: 1335.
+[04.11.2026 20:06:41:145 - Net][Message]: [PhotonManager.Update] Idle state, disconnecting
+[04.11.2026 20:06:41:145 - Net][Message]: OnStateChanged(ConnectedToMasterServer, Disconnecting)
+[04.11.2026 20:06:41:152 - Net][Message]: OnStateChanged(Disconnecting, Disconnected)
+[04.11.2026 20:06:41:152 - Net][Message]: PhotonManager.OnDisconnected() cause=DisconnectByClientLogic
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame.StopPlaying] shouldLeave=True, reason=OnDisconnected
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame][FSM] Fire: ToStopPlaying
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame][FSM] Process: ToStopPlaying, NetInitialized -> StopPlaying
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame][FSM] State changed: NetInitialized -> StopPlaying
+[04.11.2026 20:06:41:152 - Net][Message]: [PhotonManager.LeaveRoomAsync] leave not needed
+[04.11.2026 20:06:41:152 - Net][Message]: [PhotonManager.ClearState]
+[04.11.2026 20:06:41:152 - Net][Message]: [LobbyNetManager.OnLeave]
+[04.11.2026 20:06:41:152 - Net][Message]: [StopPlayingState.WaitPhotonStableState]
+[04.11.2026 20:06:41:152 - Net][Message]: [StopPlayingState.OnEnter] end
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame][FSM] Fire: NoConnection
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame][FSM] Process: NoConnection, StopPlaying -> PlatformInitialized
+[04.11.2026 20:06:41:152 - Net][Message]: [NetGame][FSM] State changed: StopPlaying -> PlatformInitialized
+[04.11.2026 20:07:21:247 - UI][Message]: [MonoSingleton] There is no object of type Owlcat.Runtime.UniRx.LastValueOnLateUpdateObservableFabric. Creating new.
+[04.11.2026 20:07:36:663 - Audio][Message]: WwiseUnity: Audio driver destroyed.
+[04.11.2026 20:07:36:668 - Camera][Message]: Camera MainCamera (UnityEngine.Camera)(Main) removed from camera stack registry
+[04.11.2026 20:07:36:668 - Camera][Message]: Camera stack updated
+[04.11.2026 20:07:36:668 - MainMenuLight][Message]: MainMenuAnimationsController.OnDisable()
+[04.11.2026 20:07:36:669 - MainMenuLight][Message]: MainMenuAnimationsController.OnDestroy()
+[04.11.2026 20:07:36:671 - UnityModManager][Message]: OwlcatUnityModManager: Destroying when exit.
+[04.11.2026 20:07:36:680 - Camera][Message]: Camera UICamera(Clone) (UnityEngine.Camera)(Ui) removed from camera stack registry
+[04.11.2026 20:07:36:680 - Camera][Message]: Camera stack updated
+[04.11.2026 20:07:36:736 - TechArt][Message]: OccluderFadeSystem: Available status changed (False).
+[04.11.2026 20:07:36:736 - TechArt][Message]: OccluderFadeSystem: Stopping service...
+[04.11.2026 20:07:36:738 - TechArt][Message]: OccluderFadeSystem: Service stopped.

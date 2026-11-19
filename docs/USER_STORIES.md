@@ -34,3 +34,4 @@ _Nothing recorded yet._
 | RTS-T11 | 2026-11-10 | chore | closed | Crash recovery / fleet sync: commit the regenerated docs/USER_STORIES.md left uncommitted after other tickets closed elsewhere | — |
 | RTS-T12 | 2026-11-10 | chore | closed | Adopt the shared docs-site pipeline: turn on GitHub Pages | — |
 | RTS-T13 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
+| RTS-T14 | 2026-11-18 | chore | closed | Add logs | — |
