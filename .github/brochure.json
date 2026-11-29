@@ -1,0 +1,59 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "name": "Rogue Trader Shared",
+  "kind": "library",
+  "tagline": "One import, and your Rogue Trader mod builds, installs and ships.",
+  "summary": "The shared MSBuild kit and source helpers behind MindAttic's Warhammer 40,000: Rogue Trader mods. It finds the game, references its assemblies, packages the release zip, and fails the build on the Owlcat-format mistakes that would otherwise only show up as a hung loading screen.",
+  "pitchTitle": "Catch the mistakes before the game does",
+  "pitch": [
+    "Modding Rogue Trader means fighting the same plumbing in every project: where is the game installed, which of its hundreds of assemblies to reference, how to install the mod for testing and how to zip it for Nexus. Rogue Trader Shared answers all of it once. A mod's csproj imports one props file and gets a working build, install and `dist/` zip.",
+    "The bigger win is the build checks. An Owlcat-format mod with no `Bundles` folder silently loads none of its blueprints. Missing bundle sections in `OwlcatModificationSettings.json` hang the game on its first loading screen. A number where a component patch expects an enum string stops the game while it loads a save. None of these fail until you are in game. With `<OwlcatModification>true</OwlcatModification>`, every one fails the build instead, with the fix spelled out.",
+    "It is shared **source**, not a DLL. Several mods run in one game process, and a shared DLL would load once for all of them, so mods built against different versions would break each other. Instead each mod compiles these files into its own assembly as `internal` types, and every mod stays independent."
+  ],
+  "audience": [
+    { "title": "Rogue Trader modders", "text": "Start a new mod from a working build, install and release pipeline instead of copying one from an older project." },
+    { "title": "Owlcat-format mod authors", "text": "Get the three loader traps that silently break blueprint mods caught at build time, not in Player.log." },
+    { "title": "Tool writers", "text": "Read every blueprint straight from Owlcat's modding template with one call, from a modern .NET command-line tool." }
+  ],
+  "features": [
+    { "title": "Game paths found for you", "text": "`RogueTrader.Game.props` sets `GameDir`, `Managed`, `GameDataDir` and the modding template path, each overridable with `-p:Name=value`." },
+    { "title": "Every game assembly referenced", "text": "`RogueTrader.Mod.props` references every game assembly except the framework ones, so a net48 mod compiles against the real game code with no Unity install." },
+    { "title": "Release zips on Release builds", "text": "`dotnet build -c Release` zips the installed mod to `dist/<ModFolderName>-<ModVersion>.zip`, ready to upload." },
+    { "title": "Owlcat-format build checks", "text": "Fails the build when the installed mod lacks `Bundles`, the empty bundle sections in its settings JSON, or string enum values in `*.jbp_patch` files." },
+    { "title": "Mod log helper", "text": "`ModLog` writes to the game's own mod log in `Player.log`, every line tagged with your mod's name." },
+    { "title": "Icons without asset bundles", "text": "`Sprites.FromPng(path)` turns a PNG on disk into a Unity `Sprite`, so hotbar icons need no Unity project." },
+    { "title": "Live text swaps", "text": "`LocalizationOverlay` replaces strings in the loaded localization pack in memory and puts the originals back when switched off." },
+    { "title": "Blueprints as JSON", "text": "`BlueprintArchive.Read` returns every blueprint's path and JSON, straight from `WhRtModificationTemplate.tar` or an extracted Blueprints folder." }
+  ],
+  "stepsTitle": "From empty csproj to a release zip",
+  "steps": [
+    { "title": "Check it out beside your mod", "text": "Clone Rogue Trader Shared as a sibling of your mod's repo, or point `-p:RogueTraderShared=<path>` at it." },
+    { "title": "Import one props file", "text": "Import `RogueTrader.Mod.props` and set `ModFolderName`, `ModInstallDir` and `ModVersion`." },
+    { "title": "Build and play", "text": "`dotnet build` compiles against the game's DLLs and installs the mod for your next game launch." },
+    { "title": "Ship it", "text": "`dotnet build -c Release` writes the upload zip to `dist/`." }
+  ],
+  "quickstart": {
+    "title": "Wire it into a mod",
+    "text": "Add this to the mod's csproj, then fill in your own `InstallMod` target that copies the mod's files.",
+    "lang": "xml",
+    "code": "<PropertyGroup>\n  <RogueTraderShared Condition=\"'$(RogueTraderShared)' == ''\">$(MSBuildThisFileDirectory)..\\..\\..\\Mods.RogueTrader.Shared</RogueTraderShared>\n</PropertyGroup>\n<Import Project=\"$(RogueTraderShared)\\RogueTrader.Mod.props\" />\n<PropertyGroup>\n  <ModFolderName>MyMod</ModFolderName>\n  <ModInstallDir>$(GameDataDir)\\Modifications\\$(ModFolderName)</ModInstallDir>\n  <ModVersion>1.0.0</ModVersion>\n</PropertyGroup>"
+  },
+  "stack": ["C#", "MSBuild", ".NET Framework 4.8", ".NET 8+", "Warhammer 40,000: Rogue Trader"],
+  "ecosystem": {
+    "text": [
+      "Rogue Trader Shared sits under every MindAttic Rogue Trader mod. Overwatch builds on it as an Owlcat-format mod, Brevity as a Unity Mod Manager mod plus its command-line tools.",
+      "It stays deliberately small: a helper lands here only once a second mod needs it, or when it is plumbing every mod needs."
+    ],
+    "related": [
+      { "name": "Mods.RogueTrader.Overwatch", "text": "Overwatch, Reflex Shot and Suppression for every gun" },
+      { "name": "Mods.RogueTrader.Brevity", "text": "The game's dialogue, about 65% shorter" }
+    ]
+  },
+  "status": {
+    "stage": "Stable",
+    "headline": "Functionally complete; tagging 1.0.0",
+    "text": "Game paths, references, release packaging, the three Owlcat-format build checks and the runtime and tool helpers are all in place, and both mods ship on it (Overwatch 6.0.0, Brevity 3.0.0). What is left is confirming both consumers build clean on main and tagging the release.",
+    "milestone": "Shared 1.0.0: both mods building on it, the README current, and the commit tagged v1.0.0."
+  },
+  "callToAction": "Build your next Rogue Trader mod on it"
+}
