@@ -11,6 +11,11 @@ would be loaded once, so mods built against different versions of it would break
 Check it out next to the mods (`D:\Projects\MindAttic\Mods.RogueTrader.Shared`); they import it by
 relative path, or set `-p:RogueTraderShared=<path>`.
 
+## Scope
+
+[SPEC.md](SPEC.md) is the complete product, built and unbuilt, with every story and its ticket;
+[RELEASE.md](RELEASE.md) is the current finish line (MS-81, Shared 1.0.0), which completes it.
+
 ## What's in it
 
 | File | Import from | Gives you |
