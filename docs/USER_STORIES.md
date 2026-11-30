@@ -38,7 +38,7 @@ _Nothing recorded yet._
 | RTS-T15 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop; library is functionally done |
 | RTS-T16 | 2026-11-27 | feature | open | Both consumer mods verified on main, README current, v1.0.0 tagged | — |
 | RTS-T17 | 2026-11-27 | feature | open | Overwatch and Brevity build clean against Shared main, then v1.0.0 is tagged | — |
-| RTS-T18 | 2026-11-27 | feature | open | README links and names match the renamed Mods.RogueTrader.* repos | — |
+| RTS-T18 | 2026-11-27 | feature | open | The overview and AGENTS.md name and link the renamed Mods.RogueTrader.* repos | — |
 | RTS-T19 | 2026-11-27 | chore | open | Build Mods.RogueTrader.Overwatch src/RogueTrader.Overwatch and Mods.RogueTrader.Brevity src/BrevityMod and tools/DialogueExport (-c Release) against Shared main, fix any break here, then tag and push v1.0.0 | — |
 | RTS-T20 | 2026-11-27 | docs | open | Update docs/overview.md and AGENTS.md links and names from RogueTrader.Brevity/RogueTrader.Overwatch to the renamed Mods.RogueTrader.* GitHub repos and checkout folders | — |
 | RTS-T21 | 2026-11-27 | feature | wont-do | MS-81 check #2 (exists) fails: v1.0.0 tag on mindattic/Mods.RogueTrader.Shared | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
