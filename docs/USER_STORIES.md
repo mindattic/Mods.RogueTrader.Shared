@@ -48,3 +48,4 @@ _Nothing recorded yet._
 | RTS-T25 | 2026-11-30 | feature | closed | One props import gives a mod its game references, install and dist zip, empty folders kept | built: MAT-T360 consolidation; RogueTrader.Game.props, RogueTrader.Package.targets |
 | RTS-T26 | 2026-11-30 | feature | closed | The build fails on a missing Bundles folder, missing bundle sections, or numeric enums in patches | built: MAT-T360 consolidation; RogueTrader.OwlcatMod.targets |
 | RTS-T27 | 2026-11-30 | feature | closed | ModLog, Sprites.FromPng, LocalizationOverlay and BlueprintArchive compiled into each consumer | built: MAT-T360 consolidation; src/Runtime, src/Tools |
+| RTS-T28 | 2026-11-30 | feature | closed | A command-line tool imports RogueTrader.Tools.props and gets the game paths and the shared tool sources (BlueprintArchive) | built: 311f523 (RogueTrader.Tools.props) |

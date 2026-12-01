@@ -43,6 +43,9 @@ Status is **built** (closed ticket, with evidence) or **MS-81**: the milestone i
   build setup of my own.
 - **S1.1.2 Empty folders survive packaging** — RTS-T3 — built
   Acceptance: Given a mod with an empty `Bundles` folder, then the release zip keeps it.
+- **S1.1.3 One import builds a tool** — RTS-T28 — built
+  As a command-line tool (net8+), I want one `RogueTrader.Tools.props` import to give me the game paths and the shared
+  tool sources, so that I read blueprints the same way every tool does.
 #### F1.2 Owlcat-mod build checks — RTS-T26 — built
 - **S1.2.1 Bundles and settings sections** — RTS-T4 — built
 - **S1.2.2 String enums in patches** — RTS-T5 — built
@@ -81,3 +84,4 @@ Status is **built** (closed ticket, with evidence) or **MS-81**: the milestone i
 |---|---|---|
 | 2026-11-30 | Specification written from overview, BIBLE, RELEASE, the code and the ticket history; built work filed as epic RTS-T24; RTS-T20 now targets docs/overview.md and AGENTS.md | MAT-T388 |
 | 2026-11-30 | MAT-T462 single-source pass: 1 renamed (RTS-T18), 0 buckets dissolved, 0 requires added here (RTO-T134 now requires RTS-T19), 0 platform re-points | MAT-T474 |
+| 2026-11-30 | Build-up comb (MAT-T484): S1.1.3 "One import builds a tool" (RTS-T28) filed as built for `RogueTrader.Tools.props`, which no story covered | RTS-T28 |
