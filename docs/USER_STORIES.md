@@ -36,7 +36,7 @@ _Nothing recorded yet._
 | RTS-T13 | 2026-11-17 | docs | closed | Update USER_STORIES.md | — |
 | RTS-T14 | 2026-11-18 | chore | closed | Add logs | — |
 | RTS-T15 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended bughunt loop; library is functionally done |
-| RTS-T16 | 2026-11-27 | feature | open | Both consumer mods verified on main, README current, v1.0.0 tagged | — |
+| RTS-T16 | 2026-11-27 | feature | closed | Both consumer mods verified on main, README current, v1.0.0 tagged | children done |
 | RTS-T17 | 2026-11-27 | feature | closed | Overwatch and Brevity build clean against Shared main, then v1.0.0 is tagged | children done |
 | RTS-T18 | 2026-11-27 | feature | closed | The overview and AGENTS.md name and link the renamed Mods.RogueTrader.* repos | children done |
 | RTS-T19 | 2026-11-27 | chore | closed | Build Mods.RogueTrader.Overwatch src/RogueTrader.Overwatch and Mods.RogueTrader.Brevity src/BrevityMod and tools/DialogueExport (-c Release) against Shared main, fix any break here, then tag and push v1.0.0 | v1.0.0 at 3327d07; consumers built clean -c Release (Overwatch, BrevityMod, DialogueExport) |
@@ -49,4 +49,4 @@ _Nothing recorded yet._
 | RTS-T26 | 2026-11-30 | feature | closed | The build fails on a missing Bundles folder, missing bundle sections, or numeric enums in patches | built: MAT-T360 consolidation; RogueTrader.OwlcatMod.targets |
 | RTS-T27 | 2026-11-30 | feature | closed | ModLog, Sprites.FromPng, LocalizationOverlay and BlueprintArchive compiled into each consumer | built: MAT-T360 consolidation; src/Runtime, src/Tools |
 | RTS-T28 | 2026-11-30 | feature | closed | A command-line tool imports RogueTrader.Tools.props and gets the game paths and the shared tool sources (BlueprintArchive) | built: 311f523 (RogueTrader.Tools.props); ledger 60c72b7 |
-| RTS-T29 | 2026-11-30 | feature | open | Shared 1.0.0 works as one: the v1.0.0 tag (F2.1) is cut on a main that already carries the renamed-repo docs (F2.2, so RTS-T19 requires RTS-T20); prove it by checking the tag's tree holds the corrected overview and AGENTS.md and is the commit both consumers built clean against, and that RELEASE.md's MS-81 checks all pass | — |
+| RTS-T29 | 2026-11-30 | feature | closed | Shared 1.0.0 works as one: the v1.0.0 tag (F2.1) is cut on a main that already carries the renamed-repo docs (F2.2, so RTS-T19 requires RTS-T20); prove it by checking the tag's tree holds the corrected overview and AGENTS.md and is the commit both consumers built clean against, and that RELEASE.md's MS-81 checks all pass | ba39222; tag v1.0.0 = 3327d07 holds the docs fix |
